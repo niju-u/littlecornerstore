@@ -1,0 +1,19 @@
+# Little Corner Store - Dahl Woodworks interior (18 x 13 tiles, 16 px each)
+# Rebuild the scene after editing:  godot --headless --path . --script res://tools/build_maps.gd
+# Legend:
+#   #  wall top (cap)             b  plank wall face    w  plaster wall face
+#   ,  wood floor                 m  entrance mat
+# Lines starting with "# " are comments. Buildings and props: dahl_woodworks_props.json
+##################
+#bbbbbbbbbbbbbbbb#
+#bbbbbbbbbbbbbbbb#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,,,,,,,,,,#
+#,,,,,,,mm,,,,,,,#
+########mm########

@@ -1,0 +1,106 @@
+{
+	"_comment": "Built by tools/build_maps.gd. x/y = the prop's base (floor contact point) in pixels; exits x/y = top-left. Henrik's workshop: the counter is his shop (FurnitureShop).",
+	"scenes": {
+		"workbench": "res://scenes/objects/furniture/workbench.tscn",
+		"tool_wall": "res://scenes/objects/furniture/tool_wall.tscn",
+		"lumber_rack": "res://scenes/objects/furniture/lumber_rack.tscn",
+		"lathe": "res://scenes/objects/furniture/lathe.tscn",
+		"wood_counter": "res://scenes/objects/furniture/wood_counter.tscn",
+		"furniture_samples": "res://scenes/objects/furniture/furniture_samples.tscn",
+		"cardboard_boxes": "res://scenes/objects/furniture/cardboard_boxes.tscn",
+		"henrik_dahl": "res://scenes/npcs/henrik_dahl.tscn"
+	},
+	"props": [
+		{
+			"name": "ToolWall",
+			"scene": "tool_wall",
+			"x": 72,
+			"y": 44
+		},
+		{
+			"name": "Workbench",
+			"scene": "workbench",
+			"x": 72,
+			"y": 88
+		},
+		{
+			"name": "Lathe",
+			"scene": "lathe",
+			"x": 140,
+			"y": 100
+		},
+		{
+			"name": "LumberRackA",
+			"scene": "lumber_rack",
+			"x": 216,
+			"y": 72
+		},
+		{
+			"name": "LumberRackB",
+			"scene": "lumber_rack",
+			"x": 252,
+			"y": 72,
+			"set": {
+				"Interactable:messages": [
+					"Short offcuts, sorted by colour. Henrik saves every one."
+				]
+			}
+		},
+		{
+			"name": "FurnitureSamples",
+			"scene": "furniture_samples",
+			"x": 56,
+			"y": 168
+		},
+		{
+			"name": "HenrikDahl",
+			"scene": "henrik_dahl",
+			"x": 216,
+			"y": 146,
+			"set": {
+				".:facing": "down"
+			}
+		},
+		{
+			"name": "Counter",
+			"scene": "wood_counter",
+			"x": 216,
+			"y": 168
+		},
+		{
+			"name": "FlatPacks",
+			"scene": "cardboard_boxes",
+			"x": 252,
+			"y": 194,
+			"variant": 1,
+			"set": {
+				"Interactable:messages": [
+					"Flat-packed shelves, labelled CORNER STOP. Someone's been busy."
+				]
+			}
+		}
+	],
+	"spawns": {
+		"entrance": {
+			"x": 144,
+			"y": 180,
+			"facing": "up"
+		},
+		"counter": {
+			"x": 216,
+			"y": 190,
+			"facing": "up"
+		}
+	},
+	"exits": [
+		{
+			"name": "ToMarketStreet",
+			"x": 128,
+			"y": 202,
+			"w": 32,
+			"h": 6,
+			"target_map": "market_street",
+			"target_spawn": "from_woodworks"
+		}
+	]
+}

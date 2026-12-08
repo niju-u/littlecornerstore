@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/store/stock_fridge.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/objects/prop_variant.gd" id="2_variant"]
+[ext_resource type="Script" path="res://scripts/store/shelf.gd" id="3_shelf"]
+[ext_resource type="Script" path="res://scripts/store/furniture.gd" id="4_furniture"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(30, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(30, 16)
+
+[node name="StockFridge" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("2_variant")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-16, -56)
+hframes = 2
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Shelf" type="Area2D" parent="."]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("3_shelf")
+prompt_text = "Manage"
+prompt_offset = Vector2(0, -62)
+
+[node name="Shape" type="CollisionShape2D" parent="Shelf"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Furniture" type="Node" parent="."]
+script = ExtResource("4_furniture")
+kind = "stock_fridge"

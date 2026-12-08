@@ -1,0 +1,31 @@
+{
+	"_comment": "Stock-holding fixtures inside Corner Stop. Shelf and storage scenes on the map refer to these ids (set per instance in data/maps/corner_stop_props.json). slots x slot_capacity = shelf capacity. working = false fixtures refuse stock (the broken fridge).",
+	"shelves": [
+		{"id": "fridge_tea", "type": "drink_fridge", "slots": 3, "slot_capacity": 4, "working": true},
+		{"id": "fridge_broken", "type": "drink_fridge", "slots": 3, "slot_capacity": 4, "working": false},
+		{"id": "fridge_soda", "type": "drink_fridge", "slots": 3, "slot_capacity": 4, "working": true},
+		{"id": "chiller_fresh", "type": "fresh_chiller", "slots": 3, "slot_capacity": 4, "working": true},
+		{"id": "shelf_snacks_a", "type": "snack_shelf", "slots": 3, "slot_capacity": 6, "working": true},
+		{"id": "shelf_snacks_b", "type": "snack_shelf", "slots": 3, "slot_capacity": 6, "working": true},
+		{"id": "shelf_instant", "type": "instant_shelf", "slots": 3, "slot_capacity": 6, "working": true},
+		{"id": "shelf_household", "type": "household_shelf", "slots": 3, "slot_capacity": 6, "working": true},
+		{"id": "candy_counter", "type": "candy_display", "slots": 2, "slot_capacity": 6, "working": true},
+		{"id": "display_rack_a", "type": "display_rack", "slots": 3, "slot_capacity": 5, "working": true}
+	],
+	"storage": [
+		{"id": "rack_a", "name": "Storage rack A", "capacity": 120},
+		{"id": "rack_b", "name": "Storage rack B", "capacity": 120}
+	],
+	"floor": {
+		"_comment": "Placement rules for moving furniture inside Corner Stop (tile cells, 16 px). Walls and fixed props (the counter, the order computer, the magazine rack...) block by their collision. no_place = cells kept clear (the entrance, the doorway to the storage room, and the customer side of the counter, where customers will queue in Milestone 4). Every fixture's front, and each must_reach group, must stay reachable on foot from the entrance. delivery_cells = where suppliers leave new boxes (first free cell). Boxes stand one per cell, can be walked past, and furniture can't be placed on them.",
+		"entrance": [[8, 14], [9, 14]],
+		"no_place": [[8, 15], [9, 15], [8, 14], [9, 14], [8, 13], [9, 13], [17, 7], [18, 7], [18, 8], [19, 7], [19, 8], [12, 13], [13, 13], [14, 13], [15, 13], [16, 13]],
+		"delivery_cells": [[19, 4], [20, 4], [21, 4], [22, 4], [23, 4], [24, 4], [19, 5], [20, 5], [21, 5], [22, 5], [23, 5], [24, 5], [19, 6], [20, 6], [21, 6], [22, 6], [23, 6], [24, 6], [19, 7], [20, 7], [21, 7], [22, 7], [23, 7], [24, 7]],
+		"must_reach": [
+			{"name": "the front of the counter", "cells": [[12, 13], [13, 13], [14, 13], [15, 13], [16, 13]]},
+			{"name": "the space behind the counter", "cells": [[12, 10], [13, 10], [14, 10], [15, 10], [16, 10]]},
+			{"name": "the order computer", "cells": [[16, 10], [17, 10]]},
+			{"name": "the delivery door", "cells": [[21, 3], [22, 3]]}
+		]
+	}
+}

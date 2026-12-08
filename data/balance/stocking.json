@@ -1,0 +1,24 @@
+{
+	"_comment": "Tuning for stocking and the store economy (Milestone 3). carry_limit = loose units the player can carry across the hotbar at once (whole boxes don't count; a stocking basket can raise it later). hotbar_slots = slots on the 1-9 hotbar (section 4B). max_carried_boxes = whole delivery boxes carried at once. bag_rows / bag_unlocked_rows = rows of hotbar_slots slots on the bag screen; the top row is the hotbar and only unlocked rows hold anything. sell_back_rate = share of the purchase price (or a shelf's price) a shop pays when the player sells back to it.",
+	"carry_limit": 12,
+	"hotbar_slots": 9,
+	"max_carried_boxes": 3,
+	"bag_rows": 3,
+	"bag_unlocked_rows": 1,
+	"sell_back_rate": 0.5,
+	"max_delivery_boxes": 12,
+	"starting_business_funds": 5000,
+	"starter_boxes": [
+		{"product": "green_tea", "qty": 12},
+		{"product": "fizz_soda", "qty": 12},
+		{"product": "potato_chips", "qty": 12},
+		{"product": "cup_noodles", "qty": 12},
+		{"product": "choco_cookies", "qty": 12},
+		{"product": "tissue_box", "qty": 6}
+	],
+	"starter_storage": [
+		{"location": "rack_a", "product": "ballpoint_pen", "qty": 10},
+		{"location": "rack_a", "product": "hand_soap", "qty": 6},
+		{"location": "rack_b", "product": "mineral_water", "qty": 8}
+	]
+}

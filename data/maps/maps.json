@@ -1,0 +1,58 @@
+{
+	"maps": {
+		"central_town": {
+			"scene": "res://scenes/maps/central_town.tscn",
+			"display_name": "Hanamori - Central Town",
+			"kind": "exterior",
+			"layout": "res://data/maps/central_town_layout.txt",
+			"props": "res://data/maps/central_town_props.json",
+			"seed": 20261207,
+			"description": "The heart of town: the paved square with its fountain, the clock-tower Town Hall, Corner Stop and the player's cottage on its north side, the cherry garden, and the main road along the south (replaced Corner Street and Town Square on 2026-12-07)."
+		},
+		"corner_stop": {
+			"scene": "res://scenes/maps/corner_stop.tscn",
+			"display_name": "Corner Stop",
+			"kind": "interior",
+			"layout": "res://data/maps/corner_stop_layout.txt",
+			"props": "res://data/maps/corner_stop_props.json",
+			"seed": 7,
+			"description": "The rundown store: sales floor, checkout counter and storage room."
+		},
+		"cottage": {
+			"scene": "res://scenes/maps/cottage.tscn",
+			"display_name": "Your Cottage",
+			"kind": "interior",
+			"layout": "res://data/maps/cottage_layout.txt",
+			"props": "res://data/maps/cottage_props.json",
+			"seed": 11,
+			"description": "The player's home: kitchen, living area, tatami bedroom and storage corner."
+		},
+		"residential": {
+			"scene": "res://scenes/maps/residential.tscn",
+			"display_name": "Hanamori - Residential Neighborhood",
+			"kind": "exterior",
+			"layout": "res://data/maps/residential_layout.txt",
+			"props": "res://data/maps/residential_props.json",
+			"seed": 1207,
+			"description": "North of Central Town: neighbours' homes, the clinic and the community garden."
+		},
+		"market_street": {
+			"scene": "res://scenes/maps/market_street.tscn",
+			"display_name": "Hanamori - Market Street",
+			"kind": "exterior",
+			"layout": "res://data/maps/market_street_layout.txt",
+			"props": "res://data/maps/market_street_props.json",
+			"seed": 2512,
+			"description": "West of Central Town: Dahl Woodworks, Casa Sofia, the boutique, music shop, arcade and mechanic on the north side; the flower shop, cafe, bookstore and bakery on the south side of the market."
+		},
+		"dahl_woodworks": {
+			"scene": "res://scenes/maps/dahl_woodworks.tscn",
+			"display_name": "Dahl Woodworks",
+			"kind": "interior",
+			"layout": "res://data/maps/dahl_woodworks_layout.txt",
+			"props": "res://data/maps/dahl_woodworks_props.json",
+			"seed": 31,
+			"description": "Henrik's workshop: workbench, tools, lumber, and the counter where he sells shelves."
+		}
+	}
+}

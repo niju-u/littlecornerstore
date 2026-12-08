@@ -1,0 +1,7 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/store/bought_shelves.gd" id="1_bought"]
+
+[node name="BoughtShelves" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_bought")

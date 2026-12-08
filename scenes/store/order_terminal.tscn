@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/store/order_terminal.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/store/order_terminal.gd" id="3_terminal"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(28, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(28, 14)
+
+[node name="OrderTerminal" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-16, -38)
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Terminal" type="Area2D" parent="."]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("3_terminal")
+prompt_text = "Order"
+prompt_offset = Vector2(0, -44)
+
+[node name="Shape" type="CollisionShape2D" parent="Terminal"]
+shape = SubResource("RectangleShape2D_i0")

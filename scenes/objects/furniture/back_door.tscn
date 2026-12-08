@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environments/furniture/back_door.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/objects/map_door.gd" id="3_door"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(24, 12)
+
+[node name="BackDoor" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-14, -34)
+
+[node name="Door" type="Area2D" parent="."]
+position = Vector2(0, 6)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("3_door")
+prompt_text = "Open"
+messages = PackedStringArray("The delivery door. The lock has rusted shut.", "It will need fixing before any supplier can deliver here.")
+prompt_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="Door"]
+shape = SubResource("RectangleShape2D_i0")

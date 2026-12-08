@@ -1,0 +1,431 @@
+{
+  "_comment": "Central Town (user, 2026-12-07: follow the town picture). Coordinates are pixels; buildings and props stand on their base point.",
+  "scenes": {
+    "town_hall": "res://scenes/objects/town/town_hall.tscn",
+    "corner_stop": "res://scenes/objects/buildings/corner_stop_exterior.tscn",
+    "cottage": "res://scenes/objects/buildings/player_cottage.tscn",
+    "big_tree": "res://scenes/objects/town/big_tree.tscn",
+    "lamp_post": "res://scenes/objects/town/lamp_post.tscn",
+    "park_bench": "res://scenes/objects/town/park_bench.tscn",
+    "fountain": "res://scenes/objects/town/fountain.tscn",
+    "planter": "res://scenes/objects/town/planter.tscn",
+    "flower_bush": "res://scenes/objects/town/flower_bush.tscn",
+    "mailbox": "res://scenes/objects/props/mailbox.tscn",
+    "notice_board": "res://scenes/objects/props/notice_board.tscn",
+    "bus_stop": "res://scenes/objects/props/bus_stop.tscn",
+    "hokora": "res://scenes/objects/props/hokora.tscn",
+    "stone_lantern": "res://scenes/objects/props/stone_lantern.tscn",
+    "road_barrier": "res://scenes/objects/props/road_barrier.tscn",
+    "black_cat": "res://scenes/objects/props/black_cat.tscn",
+    "vending_machine": "res://scenes/objects/props/vending_machine.tscn"
+  },
+  "props": [
+    {
+      "scene": "big_tree",
+      "x": 20,
+      "y": 70,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 104,
+      "y": 40,
+      "variant": 1
+    },
+    {
+      "scene": "big_tree",
+      "x": 150,
+      "y": 96,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 372,
+      "y": 40,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 452,
+      "y": 110,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 500,
+      "y": 40,
+      "variant": 1
+    },
+    {
+      "scene": "big_tree",
+      "x": 612,
+      "y": 70,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 680,
+      "y": 24,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 748,
+      "y": 90,
+      "variant": 1
+    },
+    {
+      "scene": "big_tree",
+      "x": 60,
+      "y": 200,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 450,
+      "y": 236,
+      "variant": 1
+    },
+    {
+      "scene": "big_tree",
+      "x": 758,
+      "y": 180,
+      "variant": 0
+    },
+    {
+      "scene": "big_tree",
+      "x": 12,
+      "y": 300,
+      "variant": 1
+    },
+    {
+      "scene": "town_hall",
+      "x": 248,
+      "y": 264,
+      "name": "TownHall"
+    },
+    {
+      "scene": "corner_stop",
+      "x": 530,
+      "y": 264,
+      "name": "CornerStop",
+      "set": {
+        "Door:target_map": "corner_stop",
+        "Door:target_spawn": "entrance"
+      }
+    },
+    {
+      "scene": "cottage",
+      "x": 700,
+      "y": 264,
+      "name": "PlayerCottage",
+      "set": {
+        "Door:target_map": "cottage",
+        "Door:target_spawn": "entrance"
+      }
+    },
+    {
+      "scene": "hokora",
+      "x": 100,
+      "y": 150,
+      "name": "Hokora"
+    },
+    {
+      "scene": "stone_lantern",
+      "x": 100,
+      "y": 178
+    },
+    {
+      "scene": "road_barrier",
+      "x": 48,
+      "y": 30,
+      "name": "HokoraGate",
+      "variant": 1,
+      "set": {
+        "Interactable:messages": [
+          "An old gate on the footpath behind the hokora, tangled with ivy. The path climbs toward the houses."
+        ]
+      }
+    },
+    {
+      "scene": "mailbox",
+      "x": 652,
+      "y": 286,
+      "name": "Mailbox"
+    },
+    {
+      "scene": "planter",
+      "x": 446,
+      "y": 288
+    },
+    {
+      "scene": "planter",
+      "x": 614,
+      "y": 288
+    },
+    {
+      "scene": "vending_machine",
+      "x": 424,
+      "y": 244,
+      "name": "VendingMachine"
+    },
+    {
+      "scene": "black_cat",
+      "x": 380,
+      "y": 300,
+      "name": "BlackCat"
+    },
+    {
+      "scene": "fountain",
+      "x": 248,
+      "y": 360,
+      "name": "Fountain"
+    },
+    {
+      "scene": "park_bench",
+      "x": 184,
+      "y": 414,
+      "name": "BenchWest"
+    },
+    {
+      "scene": "park_bench",
+      "x": 312,
+      "y": 414,
+      "name": "BenchEast"
+    },
+    {
+      "scene": "lamp_post",
+      "x": 150,
+      "y": 300
+    },
+    {
+      "scene": "lamp_post",
+      "x": 346,
+      "y": 300
+    },
+    {
+      "scene": "lamp_post",
+      "x": 150,
+      "y": 430
+    },
+    {
+      "scene": "lamp_post",
+      "x": 346,
+      "y": 430
+    },
+    {
+      "scene": "lamp_post",
+      "x": 474,
+      "y": 300
+    },
+    {
+      "scene": "lamp_post",
+      "x": 474,
+      "y": 430
+    },
+    {
+      "scene": "lamp_post",
+      "x": 690,
+      "y": 330
+    },
+    {
+      "scene": "lamp_post",
+      "x": 690,
+      "y": 440
+    },
+    {
+      "scene": "notice_board",
+      "x": 88,
+      "y": 300,
+      "name": "NoticeBoard"
+    },
+    {
+      "scene": "big_tree",
+      "x": 566,
+      "y": 408,
+      "variant": 1
+    },
+    {
+      "scene": "big_tree",
+      "x": 632,
+      "y": 396,
+      "variant": 0
+    },
+    {
+      "scene": "flower_bush",
+      "x": 526,
+      "y": 432
+    },
+    {
+      "scene": "flower_bush",
+      "x": 600,
+      "y": 436
+    },
+    {
+      "scene": "flower_bush",
+      "x": 650,
+      "y": 440
+    },
+    {
+      "scene": "flower_bush",
+      "x": 530,
+      "y": 370
+    },
+    {
+      "scene": "planter",
+      "x": 28,
+      "y": 436
+    },
+    {
+      "scene": "planter",
+      "x": 116,
+      "y": 436
+    },
+    {
+      "scene": "planter",
+      "x": 400,
+      "y": 436
+    },
+    {
+      "scene": "planter",
+      "x": 720,
+      "y": 436
+    },
+    {
+      "scene": "bus_stop",
+      "x": 120,
+      "y": 494,
+      "name": "BusStop"
+    },
+    {
+      "scene": "road_barrier",
+      "x": 758,
+      "y": 304,
+      "name": "EastLaneBarrier",
+      "variant": 0,
+      "set": {
+        "Interactable:messages": [
+          "The square's east side is fenced off while the lane to the clinic and the animal rescue is repaved."
+        ]
+      }
+    },
+    {
+      "scene": "road_barrier",
+      "x": 758,
+      "y": 336,
+      "variant": 0,
+      "set": {
+        "Interactable:messages": [
+          "The square's east side is fenced off while the lane to the clinic and the animal rescue is repaved."
+        ]
+      }
+    },
+    {
+      "scene": "road_barrier",
+      "x": 758,
+      "y": 512,
+      "name": "EastRoadBarrier",
+      "variant": 0,
+      "set": {
+        "Interactable:messages": [
+          "Road works. The main road east to the clinic, the rescue center and the coast reopens soon."
+        ]
+      }
+    },
+    {
+      "scene": "road_barrier",
+      "x": 758,
+      "y": 540,
+      "variant": 0,
+      "set": {
+        "Interactable:messages": [
+          "Road works. The main road east to the clinic, the rescue center and the coast reopens soon."
+        ]
+      }
+    },
+    {
+      "scene": "road_barrier",
+      "x": 360,
+      "y": 540,
+      "name": "StationBarrier",
+      "variant": 0,
+      "set": {
+        "Interactable:messages": [
+          "The crossing leads to the station. The platform is closed until the trains run again."
+        ]
+      }
+    }
+  ],
+  "spawns": {
+    "start": {
+      "x": 530,
+      "y": 292,
+      "facing": "up"
+    },
+    "from_store": {
+      "x": 530,
+      "y": 286,
+      "facing": "down"
+    },
+    "from_cottage": {
+      "x": 700,
+      "y": 288,
+      "facing": "down"
+    },
+    "from_market_street": {
+      "x": 24,
+      "y": 360,
+      "facing": "right"
+    },
+    "from_residential": {
+      "x": 416,
+      "y": 24,
+      "facing": "down"
+    },
+    "plaza": {
+      "x": 248,
+      "y": 410,
+      "facing": "down"
+    },
+    "at_town_hall": {
+      "x": 248,
+      "y": 282,
+      "facing": "up"
+    },
+    "at_hokora": {
+      "x": 100,
+      "y": 182,
+      "facing": "up"
+    }
+  },
+  "exits": [
+    {
+      "name": "ToMarketStreet",
+      "x": 0,
+      "y": 256,
+      "w": 8,
+      "h": 288,
+      "target_map": "market_street",
+      "target_spawn": "from_central_town"
+    },
+    {
+      "name": "ToResidential",
+      "x": 400,
+      "y": 0,
+      "w": 32,
+      "h": 8,
+      "target_map": "residential",
+      "target_spawn": "from_central_town"
+    },
+    {
+      "name": "HokoraPath",
+      "x": 32,
+      "y": 34,
+      "w": 32,
+      "h": 8,
+      "target_map": "residential",
+      "target_spawn": "from_hokora_path"
+    }
+  ],
+  "decals": []
+}

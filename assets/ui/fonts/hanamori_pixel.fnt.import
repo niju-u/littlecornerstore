@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://b30vrcdth56b3"
+path="res://.godot/imported/hanamori_pixel.fnt-9137d3e865cc35ba9a6fd20ad592a67f.fontdata"
+
+[deps]
+
+source_file="res://assets/ui/fonts/hanamori_pixel.fnt"
+dest_files=["res://.godot/imported/hanamori_pixel.fnt-9137d3e865cc35ba9a6fd20ad592a67f.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

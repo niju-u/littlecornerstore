@@ -1,0 +1,7 @@
+{
+	"_comment": "Suppliers (CLAUDE.md section 4). min_order = smallest order total. bulk_discount applies when the order has at least min_cases cases. delivery_days are used once the clock exists (Milestone 5); until then an order arrives the next time the player enters the store.",
+	"suppliers": [
+		{"id": "hanamori_wholesale", "name": "Hanamori Wholesale", "description": "Drinks, snacks, instant food and everyday goods.", "products": ["green_tea", "fizz_soda", "milk_tea", "mineral_water", "potato_chips", "choco_cookies", "fruit_candy", "cup_noodles", "curry_pouch", "tissue_box", "hand_soap", "ballpoint_pen"], "min_order": 1000, "bulk_discount": {"min_cases": 5, "percent": 10}, "delivery_days": ["monday", "wednesday", "friday"]},
+		{"id": "seaside_kitchen", "name": "Seaside Fresh Kitchen", "description": "Onigiri, sandwiches, bento and fresh bread, made each morning.", "products": ["salmon_onigiri", "tuna_onigiri", "egg_sandwich", "karaage_bento", "melon_bread"], "min_order": 600, "bulk_discount": {"min_cases": 6, "percent": 5}, "delivery_days": ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]}
+	]
+}

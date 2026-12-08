@@ -1,0 +1,207 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/maps/game_map.gd" id="1_jglb6"]
+[ext_resource type="TileSet" path="res://assets/tilesets/town_tileset.tres" id="2_7myxx"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/tool_wall.tscn" id="3_01mgc"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/workbench.tscn" id="4_y5ssk"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/lathe.tscn" id="5_md2i8"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/lumber_rack.tscn" id="6_vr5ao"]
+[ext_resource type="Texture2D" path="res://assets/environments/furniture/lumber_rack.png" id="7_spoxs"]
+[ext_resource type="Script" path="res://scripts/objects/interactable.gd" id="8_ckl5a"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/furniture_samples.tscn" id="9_2nwfk"]
+[ext_resource type="PackedScene" path="res://scenes/npcs/henrik_dahl.tscn" id="10_x4eib"]
+[ext_resource type="Script" path="res://scripts/npc/idle_npc.gd" id="11_8cm4k"]
+[ext_resource type="Texture2D" path="res://assets/characters/shadow.png" id="12_j03ei"]
+[ext_resource type="Texture2D" path="res://assets/characters/npcs/henrik_dahl.png" id="13_2ryrs"]
+[ext_resource type="Script" path="res://scripts/store/furniture_shop.gd" id="14_p7ovn"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/wood_counter.tscn" id="15_tlgvx"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/cardboard_boxes.tscn" id="16_8awt7"]
+[ext_resource type="Script" path="res://scripts/objects/prop_variant.gd" id="17_yifvx"]
+[ext_resource type="Texture2D" path="res://assets/environments/furniture/cardboard_boxes.png" id="18_l7pvm"]
+[ext_resource type="Script" path="res://scripts/maps/map_exit.gd" id="19_mg0m3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(36, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(36, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qnrjl"]
+size = Vector2(14, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_talk"]
+size = Vector2(24, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i8o1v"]
+size = Vector2(28, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xqh63"]
+size = Vector2(28, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wsqk3"]
+size = Vector2(32, 6)
+
+[node name="DahlWoodworks" type="Node2D" unique_id=167014753]
+script = ExtResource("1_jglb6")
+map_id = "dahl_woodworks"
+display_name = "Dahl Woodworks"
+map_size_tiles = Vector2i(18, 13)
+kind = "interior"
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=2013257975]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAoAAAABAAAAAAAAAAoAAAACAAAAAAAAAAoAAAADAAAAAAAAAAoAAAAEAAAAAAAAAAoAAAAFAAAAAAAAAAoAAAAGAAAAAAAAAAoAAAAHAAAAAAAAAAoAAAAIAAAAAAAAAAoAAAAJAAAAAAAAAAoAAAAKAAAAAAAAAAoAAAALAAAAAAAAAAoAAAAMAAAAAAAAAAoAAAANAAAAAAAAAAoAAAAOAAAAAAAAAAoAAAAPAAAAAAAAAAoAAAAQAAAAAAAAAAoAAAARAAAAAAAAAAoAAAAAAAEAAAAAAAoAAAABAAEAAAAAAA4AAAACAAEAAAAAAA4AAAADAAEAAAAAAA4AAAAEAAEAAAAAAA4AAAAFAAEAAAAAAA4AAAAGAAEAAAAAAA4AAAAHAAEAAAAAAA4AAAAIAAEAAAAAAA4AAAAJAAEAAAAAAA4AAAAKAAEAAAAAAA4AAAALAAEAAAAAAA4AAAAMAAEAAAAAAA4AAAANAAEAAAAAAA4AAAAOAAEAAAAAAA4AAAAPAAEAAAAAAA4AAAAQAAEAAAAAAA4AAAARAAEAAAAAAAoAAAAAAAIAAAAAAAoAAAABAAIAAAABAA4AAAACAAIAAAABAA4AAAADAAIAAAABAA4AAAAEAAIAAAABAA4AAAAFAAIAAAABAA4AAAAGAAIAAAABAA4AAAAHAAIAAAABAA4AAAAIAAIAAAABAA4AAAAJAAIAAAABAA4AAAAKAAIAAAABAA4AAAALAAIAAAABAA4AAAAMAAIAAAABAA4AAAANAAIAAAABAA4AAAAOAAIAAAABAA4AAAAPAAIAAAABAA4AAAAQAAIAAAABAA4AAAARAAIAAAAAAAoAAAAAAAMAAAACAAoAAAABAAMAAAAGAAwAAAACAAMAAAAGAAwAAAADAAMAAAAHAAwAAAAEAAMAAAAGAAwAAAAFAAMAAAAGAAwAAAAGAAMAAAAGAAwAAAAHAAMAAAAHAAwAAAAIAAMAAAAGAAwAAAAJAAMAAAAGAAwAAAAKAAMAAAAGAAwAAAALAAMAAAAHAAwAAAAMAAMAAAAGAAwAAAANAAMAAAAGAAwAAAAOAAMAAAAGAAwAAAAPAAMAAAAHAAwAAAAQAAMAAAAGAAwAAAARAAMAAAAAAAsAAAAAAAQAAAACAAoAAAABAAQAAAAGAAwAAAACAAQAAAAGAAwAAAADAAQAAAAGAAwAAAAEAAQAAAAHAAwAAAAFAAQAAAAGAAwAAAAGAAQAAAAGAAwAAAAHAAQAAAAGAAwAAAAIAAQAAAAHAAwAAAAJAAQAAAAGAAwAAAAKAAQAAAAGAAwAAAALAAQAAAAGAAwAAAAMAAQAAAAHAAwAAAANAAQAAAAGAAwAAAAOAAQAAAAGAAwAAAAPAAQAAAAGAAwAAAAQAAQAAAAHAAwAAAARAAQAAAAAAAsAAAAAAAUAAAACAAoAAAABAAUAAAAHAAwAAAACAAUAAAAGAAwAAAADAAUAAAAGAAwAAAAEAAUAAAAGAAwAAAAFAAUAAAAHAAwAAAAGAAUAAAAGAAwAAAAHAAUAAAAGAAwAAAAIAAUAAAAGAAwAAAAJAAUAAAAHAAwAAAAKAAUAAAAGAAwAAAALAAUAAAAGAAwAAAAMAAUAAAAGAAwAAAANAAUAAAAHAAwAAAAOAAUAAAAGAAwAAAAPAAUAAAAGAAwAAAAQAAUAAAAGAAwAAAARAAUAAAAAAAsAAAAAAAYAAAACAAoAAAABAAYAAAAGAAwAAAACAAYAAAAHAAwAAAADAAYAAAAGAAwAAAAEAAYAAAAGAAwAAAAFAAYAAAAGAAwAAAAGAAYAAAAHAAwAAAAHAAYAAAAGAAwAAAAIAAYAAAAGAAwAAAAJAAYAAAAGAAwAAAAKAAYAAAAHAAwAAAALAAYAAAAGAAwAAAAMAAYAAAAGAAwAAAANAAYAAAAGAAwAAAAOAAYAAAAHAAwAAAAPAAYAAAAGAAwAAAAQAAYAAAAGAAwAAAARAAYAAAAAAAsAAAAAAAcAAAACAAoAAAABAAcAAAAGAAwAAAACAAcAAAAGAAwAAAADAAcAAAAHAAwAAAAEAAcAAAAGAAwAAAAFAAcAAAAGAAwAAAAGAAcAAAAGAAwAAAAHAAcAAAAHAAwAAAAIAAcAAAAGAAwAAAAJAAcAAAAGAAwAAAAKAAcAAAAGAAwAAAALAAcAAAAHAAwAAAAMAAcAAAAGAAwAAAANAAcAAAAGAAwAAAAOAAcAAAAGAAwAAAAPAAcAAAAHAAwAAAAQAAcAAAAGAAwAAAARAAcAAAAAAAsAAAAAAAgAAAACAAoAAAABAAgAAAAGAAwAAAACAAgAAAAGAAwAAAADAAgAAAAGAAwAAAAEAAgAAAAHAAwAAAAFAAgAAAAGAAwAAAAGAAgAAAAGAAwAAAAHAAgAAAAGAAwAAAAIAAgAAAAHAAwAAAAJAAgAAAAGAAwAAAAKAAgAAAAGAAwAAAALAAgAAAAGAAwAAAAMAAgAAAAHAAwAAAANAAgAAAAGAAwAAAAOAAgAAAAGAAwAAAAPAAgAAAAGAAwAAAAQAAgAAAAHAAwAAAARAAgAAAAAAAsAAAAAAAkAAAACAAoAAAABAAkAAAAHAAwAAAACAAkAAAAGAAwAAAADAAkAAAAGAAwAAAAEAAkAAAAGAAwAAAAFAAkAAAAHAAwAAAAGAAkAAAAGAAwAAAAHAAkAAAAGAAwAAAAIAAkAAAAGAAwAAAAJAAkAAAAHAAwAAAAKAAkAAAAGAAwAAAALAAkAAAAGAAwAAAAMAAkAAAAGAAwAAAANAAkAAAAHAAwAAAAOAAkAAAAGAAwAAAAPAAkAAAAGAAwAAAAQAAkAAAAGAAwAAAARAAkAAAAAAAsAAAAAAAoAAAACAAoAAAABAAoAAAAGAAwAAAACAAoAAAAHAAwAAAADAAoAAAAGAAwAAAAEAAoAAAAGAAwAAAAFAAoAAAAGAAwAAAAGAAoAAAAHAAwAAAAHAAoAAAAGAAwAAAAIAAoAAAAGAAwAAAAJAAoAAAAGAAwAAAAKAAoAAAAHAAwAAAALAAoAAAAGAAwAAAAMAAoAAAAGAAwAAAANAAoAAAAGAAwAAAAOAAoAAAAHAAwAAAAPAAoAAAAGAAwAAAAQAAoAAAAGAAwAAAARAAoAAAAAAAsAAAAAAAsAAAACAAoAAAABAAsAAAAGAAwAAAACAAsAAAAGAAwAAAADAAsAAAAHAAwAAAAEAAsAAAAGAAwAAAAFAAsAAAAGAAwAAAAGAAsAAAAGAAwAAAAHAAsAAAAHAAwAAAAIAAsAAAAAAAYAAAAJAAsAAAABAAYAAAAKAAsAAAAGAAwAAAALAAsAAAAHAAwAAAAMAAsAAAAGAAwAAAANAAsAAAAGAAwAAAAOAAsAAAAGAAwAAAAPAAsAAAAHAAwAAAAQAAsAAAAGAAwAAAARAAsAAAAAAAsAAAAAAAwAAAAAAAoAAAABAAwAAAABAAoAAAACAAwAAAABAAoAAAADAAwAAAABAAoAAAAEAAwAAAABAAoAAAAFAAwAAAABAAoAAAAGAAwAAAABAAoAAAAHAAwAAAADAAoAAAAIAAwAAAAAAAYAAAAJAAwAAAABAAYAAAAKAAwAAAABAAsAAAALAAwAAAABAAoAAAAMAAwAAAABAAoAAAANAAwAAAABAAoAAAAOAAwAAAABAAoAAAAPAAwAAAABAAoAAAAQAAwAAAABAAoAAAARAAwAAAAAAAoAAAA=")
+tile_set = ExtResource("2_7myxx")
+
+[node name="Decals" type="TileMapLayer" parent="." unique_id=201478151]
+tile_map_data = PackedByteArray("AAABAAMAAAAGAAcAAAACAAMAAAAGAAcAAAADAAMAAAAGAAcAAAAEAAMAAAAGAAcAAAAFAAMAAAAGAAcAAAAGAAMAAAAGAAcAAAAHAAMAAAAGAAcAAAAIAAMAAAAGAAcAAAAJAAMAAAAGAAcAAAAKAAMAAAAGAAcAAAALAAMAAAAGAAcAAAAMAAMAAAAGAAcAAAANAAMAAAAGAAcAAAAOAAMAAAAGAAcAAAAPAAMAAAAGAAcAAAAQAAMAAAAGAAcAAAAGAAQAAAAFAAcAAAAMAAQAAAAEAAcAAAAFAAUAAAAEAAcAAAADAAYAAAAFAAcAAAANAAcAAAAFAAcAAAAOAAsAAAAEAAcAAAAQAAsAAAAFAAcAAAA=")
+tile_set = ExtResource("2_7myxx")
+collision_enabled = false
+
+[node name="FloorDecor" type="Node2D" parent="." unique_id=2092809260]
+
+[node name="Entities" type="Node2D" parent="." unique_id=1920374295]
+y_sort_enabled = true
+
+[node name="Obstacles" type="TileMapLayer" parent="Entities" unique_id=160070970]
+y_sort_enabled = true
+tile_set = ExtResource("2_7myxx")
+
+[node name="ToolWall" type="StaticBody2D" parent="Entities" unique_id=1450723740 instance=ExtResource("3_01mgc")]
+position = Vector2(72, 44)
+collision_mask = 0
+
+[node name="Workbench" type="StaticBody2D" parent="Entities" unique_id=2049101836 instance=ExtResource("4_y5ssk")]
+position = Vector2(72, 88)
+collision_mask = 0
+
+[node name="Lathe" type="StaticBody2D" parent="Entities" unique_id=1106927581 instance=ExtResource("5_md2i8")]
+position = Vector2(140, 100)
+collision_mask = 0
+
+[node name="LumberRackA" type="StaticBody2D" parent="Entities" unique_id=1321736961 instance=ExtResource("6_vr5ao")]
+position = Vector2(216, 72)
+collision_mask = 0
+
+[node name="LumberRackB" parent="Entities" unique_id=1332688616 instance=ExtResource("6_vr5ao")]
+position = Vector2(252, 72)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/LumberRackB" index="0"]
+texture = ExtResource("7_spoxs")
+centered = false
+offset = Vector2(-20, -46)
+
+[node name="Collision" parent="Entities/LumberRackB" index="1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Interactable" parent="Entities/LumberRackB" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("8_ckl5a")
+prompt_text = "Look"
+messages = PackedStringArray("Short offcuts, sorted by colour. Henrik saves every one.")
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -50)
+
+[node name="Shape" parent="Entities/LumberRackB/Interactable" index="0"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="FurnitureSamples" type="StaticBody2D" parent="Entities" unique_id=456949076 instance=ExtResource("9_2nwfk")]
+position = Vector2(56, 168)
+collision_mask = 0
+
+[node name="HenrikDahl" parent="Entities" unique_id=301324920 instance=ExtResource("10_x4eib")]
+position = Vector2(216, 146)
+collision_mask = 0
+script = ExtResource("11_8cm4k")
+
+[node name="Shadow" parent="Entities/HenrikDahl" index="0"]
+position = Vector2(0, -1)
+texture = ExtResource("12_j03ei")
+
+[node name="Sprite" parent="Entities/HenrikDahl" index="1"]
+texture = ExtResource("13_2ryrs")
+centered = false
+offset = Vector2(-16, -47)
+hframes = 6
+vframes = 4
+
+[node name="Collision" parent="Entities/HenrikDahl" index="2"]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_qnrjl")
+
+[node name="Shop" parent="Entities/HenrikDahl" index="3"]
+position = Vector2(0, -6)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("14_p7ovn")
+prompt_text = "Shop"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -48)
+
+[node name="Shape" parent="Entities/HenrikDahl/Shop" index="0"]
+shape = SubResource("RectangleShape2D_talk")
+
+[node name="Counter" type="StaticBody2D" parent="Entities" unique_id=1857377382 instance=ExtResource("15_tlgvx")]
+position = Vector2(216, 168)
+collision_mask = 0
+
+[node name="FlatPacks" parent="Entities" unique_id=1944997853 instance=ExtResource("16_8awt7")]
+position = Vector2(252, 194)
+collision_mask = 0
+script = ExtResource("17_yifvx")
+variant = 1
+
+[node name="Sprite" parent="Entities/FlatPacks" index="0"]
+texture = ExtResource("18_l7pvm")
+centered = false
+offset = Vector2(-16, -30)
+hframes = 2
+frame = 1
+
+[node name="Collision" parent="Entities/FlatPacks" index="1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_i8o1v")
+
+[node name="Interactable" parent="Entities/FlatPacks" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("8_ckl5a")
+messages = PackedStringArray("Flat-packed shelves, labelled CORNER STOP. Someone\'s been busy.")
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -36)
+
+[node name="Shape" parent="Entities/FlatPacks/Interactable" index="0"]
+shape = SubResource("RectangleShape2D_xqh63")
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=164482803]
+
+[node name="entrance" type="Marker2D" parent="SpawnPoints" unique_id=1380698208]
+position = Vector2(144, 180)
+metadata/facing = "up"
+
+[node name="counter" type="Marker2D" parent="SpawnPoints" unique_id=1672678652]
+position = Vector2(216, 190)
+metadata/facing = "up"
+
+[node name="Exits" type="Node2D" parent="." unique_id=578462661]
+
+[node name="ToMarketStreet" type="Area2D" parent="Exits" unique_id=1798273905]
+position = Vector2(144, 205)
+script = ExtResource("19_mg0m3")
+target_map = "market_street"
+target_spawn = "from_woodworks"
+
+[node name="Shape" type="CollisionShape2D" parent="Exits/ToMarketStreet" unique_id=171066517]
+shape = SubResource("RectangleShape2D_wsqk3")
+
+[editable path="Entities/LumberRackB"]
+[editable path="Entities/HenrikDahl"]
+[editable path="Entities/FlatPacks"]

@@ -1,0 +1,183 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/main/game.gd" id="1_script"]
+[ext_resource type="PackedScene" path="res://scenes/ui/interaction_prompt.tscn" id="2_prompt"]
+[ext_resource type="PackedScene" path="res://scenes/ui/message_box.tscn" id="3_message"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="4_pause"]
+[ext_resource type="Script" path="res://scripts/store/stocking_manager.gd" id="5_stocking"]
+[ext_resource type="Script" path="res://scripts/ui/action_menu.gd" id="6_menu"]
+[ext_resource type="Script" path="res://scripts/ui/hotbar.gd" id="7_hotbar"]
+[ext_resource type="Script" path="res://scripts/ui/text_prompt.gd" id="8_text"]
+[ext_resource type="Script" path="res://scripts/ui/category_picker.gd" id="8_picker"]
+[ext_resource type="Script" path="res://scripts/ui/shelf_view.gd" id="8_view"]
+[ext_resource type="Script" path="res://scripts/ui/inventory_screen.gd" id="8_bag"]
+[ext_resource type="Script" path="res://scripts/ui/shop_screen.gd" id="8_shop"]
+[ext_resource type="Script" path="res://scripts/store/furniture_placer.gd" id="9_placer"]
+[ext_resource type="Script" path="res://scripts/store/carrying_controller.gd" id="10_carrying"]
+[ext_resource type="Script" path="res://scripts/ui/item_tooltip.gd" id="11_tooltip"]
+[ext_resource type="Script" path="res://scripts/ui/tooltip_controller.gd" id="12_tips"]
+[ext_resource type="Script" path="res://scripts/ui/daily_report.gd" id="13_report"]
+[ext_resource type="Script" path="res://scripts/ui/town_map.gd" id="14_townmap"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tag"]
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+bg_color = Color(0.109804, 0.101961, 0.12549, 0.92)
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="World" type="Node2D" parent="."]
+
+[node name="InteractionPrompt" parent="World" instance=ExtResource("2_prompt")]
+
+[node name="Stocking" type="Node" parent="."]
+script = ExtResource("5_stocking")
+menu_path = NodePath("../UI/ActionMenu")
+world_path = NodePath("../World")
+text_prompt_path = NodePath("../UI/TextPrompt")
+category_picker_path = NodePath("../UI/CategoryPicker")
+shelf_view_path = NodePath("../UI/ShelfView")
+shop_screen_path = NodePath("../UI/ShopScreen")
+
+[node name="Placer" type="Node" parent="."]
+script = ExtResource("9_placer")
+world_path = NodePath("../World")
+hint_path = NodePath("../UI/PlacementHint")
+
+[node name="Carrying" type="Node" parent="."]
+script = ExtResource("10_carrying")
+game_path = NodePath("..")
+
+[node name="Tooltips" type="Node" parent="."]
+script = ExtResource("12_tips")
+game_path = NodePath("..")
+tooltip_path = NodePath("../UI/ItemTooltip")
+hotbar_path = NodePath("../UI/Hotbar")
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Hotbar" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("7_hotbar")
+
+[node name="LocationLabel" type="Label" parent="UI"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 120.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.909804, 0.894118, 0.917647, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_tag")
+text = "Location"
+
+[node name="Toast" type="Label" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = 24.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.909804, 0.894118, 0.917647, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_tag")
+text = "Game saved."
+horizontal_alignment = 1
+
+[node name="PlacementHint" type="Label" parent="UI"]
+visible = false
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -120.0
+offset_top = 30.0
+offset_right = 120.0
+offset_bottom = 46.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.909804, 0.894118, 0.917647, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_tag")
+text = "Arrows: move   R: turn   E: place   Esc: cancel"
+horizontal_alignment = 1
+
+[node name="MessageBox" parent="UI" instance=ExtResource("3_message")]
+
+[node name="PauseMenu" parent="UI" instance=ExtResource("4_pause")]
+
+[node name="ActionMenu" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("6_menu")
+
+[node name="TextPrompt" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_text")
+
+[node name="CategoryPicker" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_picker")
+
+[node name="ShelfView" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_view")
+
+[node name="ShopScreen" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_shop")
+
+[node name="InventoryScreen" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("8_bag")
+
+[node name="DailyReport" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("13_report")
+
+[node name="TownMap" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("14_townmap")
+
+[node name="ItemTooltip" type="PanelContainer" parent="UI"]
+script = ExtResource("11_tooltip")

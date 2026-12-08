@@ -1,0 +1,8 @@
+{
+	"_comment": "Tuning for the store's business day and reputation (Milestone 4). Reputation runs 0-max_reputation; starting_reputation is a new game's. Customers raise it a little when served (reputation_per_sale) and lower it a little when they leave unserved or find nothing (reputation_per_walkout), so a bad day is easy to make up. report_history = how many past daily reports are kept.",
+	"starting_reputation": 20,
+	"max_reputation": 100,
+	"reputation_per_sale": 1,
+	"reputation_per_walkout": 1,
+	"report_history": 7
+}

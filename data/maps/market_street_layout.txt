@@ -1,0 +1,46 @@
+# Little Corner Store - Market Street (70 x 36 tiles, 16 px each)
+# Rebuild the scene after editing:  godot --headless --path . --script res://tools/build_maps.gd
+# Legend:
+#   .  grass (random variants)    p  dirt path         s  sidewalk
+#   r  road                       =  road centre dash  x  crosswalk
+#   c  concrete apron             |  parking line      k  cracked concrete
+#   m  entrance mat               *  flowerbed         o  stepping stone
+#   f  fence (horizontal)         F  fence (vertical)  h  hedge
+#   z  plaza cobbles
+# Lines starting with "# " are comments. Buildings and props: market_street_props.json
+....................................pp................................
+....................................pp................................
+....................................pp................................
+....................................pp................................
+....................................pp................................
+....................................pp................................
+.pp.................................pp................................
+.pp.................................pp................................
+.pp.................................pp................................
+.pp.................................pp................................
+.pp.................................pp................................
+.pp.................................pp................................
+.pp.................................pp................................
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrxxrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+====================================xx================================
+rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrxxrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz..
+..******zzzzzz******zzzzzz******zzzzzz******zzzzzz******zzzzzz******..
+..hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh..
+......................................................................

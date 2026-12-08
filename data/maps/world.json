@@ -1,0 +1,417 @@
+{
+	"_comment": "Hanamori's districts, locations, connections and locks (WORLD_MAP.md section 6). Locations point at a spawn point in their map. A connection's 'exit' is the MapExit name, or the building node name for a door. tools/build_maps.gd copies each connection's lock onto its exit or door, so rebuild the maps after changing a lock.",
+	"districts": {
+		"central_town": {
+			"name": "Central Town",
+			"maps": [
+				"central_town",
+				"corner_stop",
+				"cottage"
+			]
+		},
+		"residential": {
+			"name": "Residential Neighborhood",
+			"maps": [
+				"residential"
+			]
+		},
+		"market_street": {
+			"name": "Market Street",
+			"maps": [
+				"market_street",
+				"dahl_woodworks"
+			]
+		},
+		"riverside_park": {
+			"name": "Riverside Park",
+			"maps": [],
+			"stage": "B"
+		},
+		"coastal": {
+			"name": "Coastal District",
+			"maps": [],
+			"stage": "C"
+		},
+		"southern_entrance": {
+			"name": "Southern Entrance",
+			"maps": [],
+			"stage": "C"
+		},
+		"northern_highlands": {
+			"name": "Northern Highlands",
+			"maps": [],
+			"stage": "D"
+		},
+		"east_end": {
+			"name": "East End",
+			"maps": [],
+			"stage": "B",
+			"_comment": "The clinic and the animal rescue center, east of Central Town (master reference, 2026-12-07)."
+		}
+	},
+	"locations": {
+		"corner_stop": {
+			"name": "Corner Stop",
+			"map": "central_town",
+			"marker": "from_store",
+			"kind": "shop"
+		},
+		"player_home": {
+			"name": "Your cottage",
+			"map": "central_town",
+			"marker": "from_cottage",
+			"kind": "home"
+		},
+		"town_square": {
+			"name": "Town square",
+			"map": "central_town",
+			"marker": "plaza",
+			"kind": "public"
+		},
+		"town_hall": {
+			"name": "Town Hall",
+			"map": "central_town",
+			"marker": "at_town_hall",
+			"kind": "public"
+		},
+		"hokora": {
+			"name": "Roadside hokora",
+			"map": "central_town",
+			"marker": "at_hokora",
+			"kind": "public"
+		},
+		"cafe": {
+			"name": "Lantern Cafe",
+			"map": "market_street",
+			"marker": "at_cafe",
+			"kind": "shop"
+		},
+		"bookstore": {
+			"name": "Hanamori Books",
+			"map": "market_street",
+			"marker": "at_bookstore",
+			"kind": "shop"
+		},
+		"bakery": {
+			"name": "Brooks Bakery",
+			"map": "market_street",
+			"marker": "at_bakery",
+			"kind": "shop"
+		},
+		"flower_shop": {
+			"name": "Petal & Stem",
+			"map": "market_street",
+			"marker": "at_flower_shop",
+			"kind": "shop"
+		},
+		"home_ayu": {
+			"name": "Ayu's house",
+			"map": "residential",
+			"marker": "at_ayu",
+			"kind": "home"
+		},
+		"home_luna": {
+			"name": "Luna's house",
+			"map": "residential",
+			"marker": "at_luna",
+			"kind": "home"
+		},
+		"home_clara": {
+			"name": "Clara's house",
+			"map": "residential",
+			"marker": "at_clara",
+			"kind": "home"
+		},
+		"home_emi": {
+			"name": "Emi's house",
+			"map": "residential",
+			"marker": "at_emi",
+			"kind": "home"
+		},
+		"home_theo": {
+			"name": "Theo's house",
+			"map": "residential",
+			"marker": "at_theo",
+			"kind": "home"
+		},
+		"home_mika": {
+			"name": "Mika's house",
+			"map": "residential",
+			"marker": "at_mika",
+			"kind": "home"
+		},
+		"home_sora": {
+			"name": "Sora's house",
+			"map": "residential",
+			"marker": "at_sora",
+			"kind": "home"
+		},
+		"home_oliver": {
+			"name": "Oliver's house",
+			"map": "residential",
+			"marker": "at_oliver",
+			"kind": "home"
+		},
+		"home_sofia": {
+			"name": "Sofia's house",
+			"map": "residential",
+			"marker": "at_sofia",
+			"kind": "home"
+		},
+		"home_daniel": {
+			"name": "Daniel's house",
+			"map": "residential",
+			"marker": "at_daniel",
+			"kind": "home"
+		},
+		"clinic": {
+			"name": "Hanamori Clinic",
+			"map": "residential",
+			"marker": "at_clinic",
+			"kind": "shop"
+		},
+		"clinic_garden": {
+			"name": "Clinic garden",
+			"map": "residential",
+			"marker": "clinic_garden",
+			"kind": "public"
+		},
+		"community_garden": {
+			"name": "Community garden",
+			"map": "residential",
+			"marker": "community_garden",
+			"kind": "public"
+		},
+		"dahl_woodworks": {
+			"name": "Dahl Woodworks",
+			"map": "market_street",
+			"marker": "from_woodworks",
+			"kind": "shop"
+		},
+		"woodworks_counter": {
+			"name": "Dahl Woodworks counter",
+			"map": "dahl_woodworks",
+			"marker": "counter",
+			"kind": "shop"
+		},
+		"restaurant": {
+			"name": "Casa Sofia",
+			"map": "market_street",
+			"marker": "at_restaurant",
+			"kind": "shop"
+		},
+		"boutique": {
+			"name": "Ribbon & Lace",
+			"map": "market_street",
+			"marker": "at_boutique",
+			"kind": "shop"
+		},
+		"music_shop": {
+			"name": "Santos Music",
+			"map": "market_street",
+			"marker": "at_music_shop",
+			"kind": "shop"
+		},
+		"arcade": {
+			"name": "Starlight Arcade",
+			"map": "market_street",
+			"marker": "at_arcade",
+			"kind": "shop"
+		},
+		"mechanic": {
+			"name": "Hanamori Auto",
+			"map": "market_street",
+			"marker": "at_mechanic",
+			"kind": "shop"
+		},
+		"market": {
+			"name": "Market Street market",
+			"map": "market_street",
+			"marker": "market",
+			"kind": "public"
+		}
+	},
+	"locks": {
+		"hokora_path": {
+			"flag": "hokora_path_cleared",
+			"message": "The footpath behind the hokora is gated and overgrown. Someone could clear it one day."
+		}
+	},
+	"connections": [
+		{
+			"from": "central_town",
+			"exit": "ToMarketStreet",
+			"to": "market_street",
+			"spawn": "from_central_town"
+		},
+		{
+			"from": "central_town",
+			"exit": "ToResidential",
+			"to": "residential",
+			"spawn": "from_central_town"
+		},
+		{
+			"from": "central_town",
+			"exit": "HokoraPath",
+			"to": "residential",
+			"spawn": "from_hokora_path",
+			"lock": "hokora_path"
+		},
+		{
+			"from": "central_town",
+			"exit": "CornerStop",
+			"to": "corner_stop",
+			"spawn": "entrance"
+		},
+		{
+			"from": "central_town",
+			"exit": "PlayerCottage",
+			"to": "cottage",
+			"spawn": "entrance"
+		},
+		{
+			"from": "corner_stop",
+			"exit": "ToCentralTown",
+			"to": "central_town",
+			"spawn": "from_store"
+		},
+		{
+			"from": "cottage",
+			"exit": "ToCentralTown",
+			"to": "central_town",
+			"spawn": "from_cottage"
+		},
+		{
+			"from": "residential",
+			"exit": "ToCentralTown",
+			"to": "central_town",
+			"spawn": "from_residential"
+		},
+		{
+			"from": "market_street",
+			"exit": "ToCentralTown",
+			"to": "central_town",
+			"spawn": "from_market_street"
+		},
+		{
+			"from": "market_street",
+			"exit": "DahlWoodworks",
+			"to": "dahl_woodworks",
+			"spawn": "entrance"
+		},
+		{
+			"from": "dahl_woodworks",
+			"exit": "ToMarketStreet",
+			"to": "market_street",
+			"spawn": "from_woodworks"
+		}
+	],
+	"overview": {
+		"_comment": "The M town map (follows references/hanamori_master_reference.png and docs/concept/town_blueprint.png). Units are an arbitrary 120 x 68 grid. 'maps' places each built outdoor map; 'districts' places districts not built yet; 'inside' shows an interior at a spawn point of the map outside it; 'closed_roads' are drawn as dotted roads toward unbuilt districts.",
+		"size": [
+			120,
+			68
+		],
+		"sea_from_x": 108,
+		"maps": {
+			"residential": [
+				52,
+				1,
+				39,
+				23
+			],
+			"market_street": [
+				1,
+				28,
+				43,
+				25
+			],
+			"central_town": [
+				45,
+				25,
+				35,
+				28
+			]
+		},
+		"districts": {
+			"northern_highlands": [
+				1,
+				1,
+				34,
+				26
+			],
+			"riverside_park": [
+				35,
+				1,
+				17,
+				23
+			],
+			"coastal": [
+				92,
+				1,
+				27,
+				23
+			],
+			"east_end": [
+				81,
+				25,
+				38,
+				28
+			],
+			"southern_entrance": [
+				24,
+				54,
+				78,
+				13
+			]
+		},
+		"inside": {
+			"corner_stop": [
+				"central_town",
+				"from_store"
+			],
+			"cottage": [
+				"central_town",
+				"from_cottage"
+			],
+			"dahl_woodworks": [
+				"market_street",
+				"from_woodworks"
+			]
+		},
+		"closed_roads": [
+			[
+				"central_town",
+				"southern_entrance"
+			],
+			[
+				"central_town",
+				"east_end"
+			],
+			[
+				"market_street",
+				"riverside_park"
+			],
+			[
+				"market_street",
+				"southern_entrance"
+			],
+			[
+				"residential",
+				"riverside_park"
+			],
+			[
+				"residential",
+				"coastal"
+			],
+			[
+				"riverside_park",
+				"northern_highlands"
+			],
+			[
+				"east_end",
+				"coastal"
+			]
+		]
+	}
+}

@@ -1,0 +1,643 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/maps/game_map.gd" id="1_2mh8j"]
+[ext_resource type="TileSet" path="res://assets/tilesets/town_tileset.tres" id="2_7spsw"]
+[ext_resource type="PackedScene" path="res://scenes/store/stock_fridge.tscn" id="3_tiimk"]
+[ext_resource type="Script" path="res://scripts/objects/prop_variant.gd" id="4_aypc8"]
+[ext_resource type="Texture2D" path="res://assets/store/stock_fridge.png" id="5_24clk"]
+[ext_resource type="Script" path="res://scripts/store/shelf.gd" id="6_sgdpw"]
+[ext_resource type="Script" path="res://scripts/store/furniture.gd" id="7_hp403"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/wall_decor.tscn" id="8_sg662"]
+[ext_resource type="PackedScene" path="res://scenes/store/fresh_chiller.tscn" id="9_vpuij"]
+[ext_resource type="Texture2D" path="res://assets/store/fresh_chiller.png" id="10_kjmbl"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/wall_photo.tscn" id="11_3mi0d"]
+[ext_resource type="PackedScene" path="res://scenes/store/stock_shelf.tscn" id="12_xo00j"]
+[ext_resource type="Texture2D" path="res://assets/store/stock_shelf.png" id="13_4qgx7"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/magazine_rack.tscn" id="14_d6yqg"]
+[ext_resource type="PackedScene" path="res://scenes/store/display_rack.tscn" id="15_2ar2q"]
+[ext_resource type="Texture2D" path="res://assets/store/display_rack.png" id="16_yiyb8"]
+[ext_resource type="PackedScene" path="res://scenes/store/candy_display.tscn" id="17_nhds8"]
+[ext_resource type="Texture2D" path="res://assets/store/candy_display.png" id="18_rko4m"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/checkout_counter.tscn" id="19_thn6m"]
+[ext_resource type="PackedScene" path="res://scenes/store/order_terminal.tscn" id="20_swci7"]
+[ext_resource type="Texture2D" path="res://assets/store/order_terminal.png" id="21_dda7p"]
+[ext_resource type="Script" path="res://scripts/store/order_terminal.gd" id="22_qul7s"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/mop_bucket.tscn" id="23_6d1ru"]
+[ext_resource type="PackedScene" path="res://scenes/objects/furniture/back_door.tscn" id="24_aw6nx"]
+[ext_resource type="Texture2D" path="res://assets/environments/furniture/back_door.png" id="25_3bttn"]
+[ext_resource type="Script" path="res://scripts/objects/map_door.gd" id="26_nnd5e"]
+[ext_resource type="PackedScene" path="res://scenes/store/delivery_area.tscn" id="27_korfm"]
+[ext_resource type="Script" path="res://scripts/store/delivery_area.gd" id="28_d4jks"]
+[ext_resource type="PackedScene" path="res://scenes/store/bought_shelves.tscn" id="29_geuco"]
+[ext_resource type="Script" path="res://scripts/store/bought_shelves.gd" id="30_whh3v"]
+[ext_resource type="PackedScene" path="res://scenes/store/storage_rack.tscn" id="31_qyv40"]
+[ext_resource type="Texture2D" path="res://assets/environments/furniture/storage_rack.png" id="32_ptk3f"]
+[ext_resource type="Script" path="res://scripts/store/storage_rack.gd" id="33_uodob"]
+[ext_resource type="PackedScene" path="res://scenes/store/open_sign.tscn" id="34_8f1ts"]
+[ext_resource type="Script" path="res://scripts/maps/map_exit.gd" id="35_23bw5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(30, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(30, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r7w63"]
+size = Vector2(48, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_obr8i"]
+size = Vector2(48, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6nnd0"]
+size = Vector2(44, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6o0f0"]
+size = Vector2(44, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12pyr"]
+size = Vector2(36, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b1rua"]
+size = Vector2(36, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jgbyi"]
+size = Vector2(34, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ws8jx"]
+size = Vector2(34, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mw50a"]
+size = Vector2(28, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_opbi1"]
+size = Vector2(28, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mtuni"]
+size = Vector2(24, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15alu"]
+size = Vector2(44, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ehkhh"]
+size = Vector2(44, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_b7tvv"]
+size = Vector2(32, 6)
+
+[node name="CornerStop" type="Node2D" unique_id=962765441]
+script = ExtResource("1_2mh8j")
+map_id = "corner_stop"
+display_name = "Corner Stop"
+map_size_tiles = Vector2i(26, 16)
+kind = "interior"
+
+[node name="Ground" type="TileMapLayer" parent="." unique_id=1136179767]
+tile_map_data = PackedByteArray("AAAAAAAAAAAAAAoAAAABAAAAAAAAAAoAAAACAAAAAAAAAAoAAAADAAAAAAAAAAoAAAAEAAAAAAAAAAoAAAAFAAAAAAAAAAoAAAAGAAAAAAAAAAoAAAAHAAAAAAAAAAoAAAAIAAAAAAAAAAoAAAAJAAAAAAAAAAoAAAAKAAAAAAAAAAoAAAALAAAAAAAAAAoAAAAMAAAAAAAAAAoAAAANAAAAAAAAAAoAAAAOAAAAAAAAAAoAAAAPAAAAAAAAAAoAAAAQAAAAAAAAAAoAAAARAAAAAAAAAAoAAAASAAAAAAAAAAoAAAATAAAAAAAAAAoAAAAUAAAAAAAAAAoAAAAVAAAAAAAAAAoAAAAWAAAAAAAAAAoAAAAXAAAAAAAAAAoAAAAYAAAAAAAAAAoAAAAZAAAAAAAAAAoAAAAAAAEAAAAAAAoAAAABAAEAAAACAAwAAAACAAEAAAACAAwAAAADAAEAAAACAAwAAAAEAAEAAAACAAwAAAAFAAEAAAACAAwAAAAGAAEAAAACAAwAAAAHAAEAAAACAAwAAAAIAAEAAAACAAwAAAAJAAEAAAACAAwAAAAKAAEAAAACAAwAAAALAAEAAAACAAwAAAAMAAEAAAACAAwAAAANAAEAAAACAAwAAAAOAAEAAAACAAwAAAAPAAEAAAACAAwAAAAQAAEAAAACAAwAAAARAAEAAAACAAwAAAASAAEAAAAAAAoAAAATAAEAAAAEAAwAAAAUAAEAAAAEAAwAAAAVAAEAAAAEAAwAAAAWAAEAAAAEAAwAAAAXAAEAAAAEAAwAAAAYAAEAAAAEAAwAAAAZAAEAAAAAAAoAAAAAAAIAAAAAAAoAAAABAAIAAAADAAwAAAACAAIAAAADAAwAAAADAAIAAAADAAwAAAAEAAIAAAADAAwAAAAFAAIAAAADAAwAAAAGAAIAAAADAAwAAAAHAAIAAAADAAwAAAAIAAIAAAADAAwAAAAJAAIAAAADAAwAAAAKAAIAAAADAAwAAAALAAIAAAADAAwAAAAMAAIAAAADAAwAAAANAAIAAAADAAwAAAAOAAIAAAADAAwAAAAPAAIAAAADAAwAAAAQAAIAAAADAAwAAAARAAIAAAADAAwAAAASAAIAAAAAAAoAAAATAAIAAAAFAAwAAAAUAAIAAAAFAAwAAAAVAAIAAAAFAAwAAAAWAAIAAAAFAAwAAAAXAAIAAAAFAAwAAAAYAAIAAAAFAAwAAAAZAAIAAAAAAAoAAAAAAAMAAAACAAoAAAABAAMAAAAAAA0AAAACAAMAAAABAA0AAAADAAMAAAAAAA0AAAAEAAMAAAABAA0AAAAFAAMAAAAAAA0AAAAGAAMAAAABAA0AAAAHAAMAAAAAAA0AAAAIAAMAAAABAA0AAAAJAAMAAAAAAA0AAAAKAAMAAAABAA0AAAALAAMAAAAAAA0AAAAMAAMAAAABAA0AAAANAAMAAAAAAA0AAAAOAAMAAAABAA0AAAAPAAMAAAAAAA0AAAAQAAMAAAABAA0AAAARAAMAAAAAAA0AAAASAAMAAAACAAsAAAATAAMAAAAFAAUAAAAUAAMAAAAFAAUAAAAVAAMAAAAFAAUAAAAWAAMAAAAFAAUAAAAXAAMAAAAFAAUAAAAYAAMAAAAFAAUAAAAZAAMAAAAAAAsAAAAAAAQAAAACAAoAAAABAAQAAAABAA0AAAACAAQAAAAAAA0AAAADAAQAAAABAA0AAAAEAAQAAAAAAA0AAAAFAAQAAAABAA0AAAAGAAQAAAAAAA0AAAAHAAQAAAABAA0AAAAIAAQAAAAAAA0AAAAJAAQAAAABAA0AAAAKAAQAAAAAAA0AAAALAAQAAAABAA0AAAAMAAQAAAAAAA0AAAANAAQAAAABAA0AAAAOAAQAAAAAAA0AAAAPAAQAAAABAA0AAAAQAAQAAAAAAA0AAAARAAQAAAABAA0AAAASAAQAAAACAAsAAAATAAQAAAAFAAUAAAAUAAQAAAAFAAUAAAAVAAQAAAAFAAUAAAAWAAQAAAAFAAUAAAAXAAQAAAAFAAUAAAAYAAQAAAAFAAUAAAAZAAQAAAAAAAsAAAAAAAUAAAACAAoAAAABAAUAAAAAAA0AAAACAAUAAAABAA0AAAADAAUAAAAAAA0AAAAEAAUAAAABAA0AAAAFAAUAAAAAAA0AAAAGAAUAAAABAA0AAAAHAAUAAAAAAA0AAAAIAAUAAAABAA0AAAAJAAUAAAAAAA0AAAAKAAUAAAABAA0AAAALAAUAAAAAAA0AAAAMAAUAAAABAA0AAAANAAUAAAAAAA0AAAAOAAUAAAABAA0AAAAPAAUAAAAAAA0AAAAQAAUAAAABAA0AAAARAAUAAAAAAA0AAAASAAUAAAACAAsAAAATAAUAAAAFAAUAAAAUAAUAAAAFAAUAAAAVAAUAAAAFAAUAAAAWAAUAAAAFAAUAAAAXAAUAAAAFAAUAAAAYAAUAAAAFAAUAAAAZAAUAAAAAAAsAAAAAAAYAAAACAAoAAAABAAYAAAABAA0AAAACAAYAAAAAAA0AAAADAAYAAAABAA0AAAAEAAYAAAAAAA0AAAAFAAYAAAABAA0AAAAGAAYAAAAAAA0AAAAHAAYAAAABAA0AAAAIAAYAAAAAAA0AAAAJAAYAAAABAA0AAAAKAAYAAAAAAA0AAAALAAYAAAABAA0AAAAMAAYAAAAAAA0AAAANAAYAAAABAA0AAAAOAAYAAAAAAA0AAAAPAAYAAAABAA0AAAAQAAYAAAAAAA0AAAARAAYAAAABAA0AAAASAAYAAAAGAAsAAAATAAYAAAAFAAUAAAAUAAYAAAAFAAUAAAAVAAYAAAAFAAUAAAAWAAYAAAAFAAUAAAAXAAYAAAAFAAUAAAAYAAYAAAAFAAUAAAAZAAYAAAAAAAsAAAAAAAcAAAACAAoAAAABAAcAAAAAAA0AAAACAAcAAAABAA0AAAADAAcAAAAAAA0AAAAEAAcAAAABAA0AAAAFAAcAAAAAAA0AAAAGAAcAAAABAA0AAAAHAAcAAAAAAA0AAAAIAAcAAAABAA0AAAAJAAcAAAAAAA0AAAAKAAcAAAABAA0AAAALAAcAAAAAAA0AAAAMAAcAAAABAA0AAAANAAcAAAAAAA0AAAAOAAcAAAABAA0AAAAPAAcAAAAAAA0AAAAQAAcAAAABAA0AAAARAAcAAAAAAA0AAAASAAcAAAABAA0AAAATAAcAAAAFAAUAAAAUAAcAAAAFAAUAAAAVAAcAAAAFAAUAAAAWAAcAAAAFAAUAAAAXAAcAAAAFAAUAAAAYAAcAAAAFAAUAAAAZAAcAAAAAAAsAAAAAAAgAAAACAAoAAAABAAgAAAABAA0AAAACAAgAAAAAAA0AAAADAAgAAAABAA0AAAAEAAgAAAAAAA0AAAAFAAgAAAABAA0AAAAGAAgAAAAAAA0AAAAHAAgAAAABAA0AAAAIAAgAAAAAAA0AAAAJAAgAAAABAA0AAAAKAAgAAAAAAA0AAAALAAgAAAABAA0AAAAMAAgAAAAAAA0AAAANAAgAAAABAA0AAAAOAAgAAAAAAA0AAAAPAAgAAAABAA0AAAAQAAgAAAAAAA0AAAARAAgAAAABAA0AAAASAAgAAAAAAA0AAAATAAgAAAAFAAUAAAAUAAgAAAAFAAUAAAAVAAgAAAAFAAUAAAAWAAgAAAAFAAUAAAAXAAgAAAAFAAUAAAAYAAgAAAAFAAUAAAAZAAgAAAAAAAsAAAAAAAkAAAACAAoAAAABAAkAAAAAAA0AAAACAAkAAAABAA0AAAADAAkAAAAAAA0AAAAEAAkAAAABAA0AAAAFAAkAAAAAAA0AAAAGAAkAAAABAA0AAAAHAAkAAAAAAA0AAAAIAAkAAAABAA0AAAAJAAkAAAAAAA0AAAAKAAkAAAABAA0AAAALAAkAAAAAAA0AAAAMAAkAAAABAA0AAAANAAkAAAAAAA0AAAAOAAkAAAABAA0AAAAPAAkAAAAAAA0AAAAQAAkAAAABAA0AAAARAAkAAAAAAA0AAAASAAkAAAADAAsAAAATAAkAAAAFAAUAAAAUAAkAAAAFAAUAAAAVAAkAAAAFAAUAAAAWAAkAAAAFAAUAAAAXAAkAAAAFAAUAAAAYAAkAAAAFAAUAAAAZAAkAAAAAAAsAAAAAAAoAAAACAAoAAAABAAoAAAABAA0AAAACAAoAAAAAAA0AAAADAAoAAAABAA0AAAAEAAoAAAAAAA0AAAAFAAoAAAABAA0AAAAGAAoAAAAAAA0AAAAHAAoAAAABAA0AAAAIAAoAAAAAAA0AAAAJAAoAAAABAA0AAAAKAAoAAAAAAA0AAAALAAoAAAABAA0AAAAMAAoAAAAAAA0AAAANAAoAAAABAA0AAAAOAAoAAAAAAA0AAAAPAAoAAAABAA0AAAAQAAoAAAAAAA0AAAARAAoAAAABAA0AAAASAAoAAAACAAsAAAATAAoAAAAFAAUAAAAUAAoAAAAFAAUAAAAVAAoAAAAFAAUAAAAWAAoAAAAFAAUAAAAXAAoAAAAFAAUAAAAYAAoAAAAFAAUAAAAZAAoAAAAAAAsAAAAAAAsAAAACAAoAAAABAAsAAAAAAA0AAAACAAsAAAABAA0AAAADAAsAAAAAAA0AAAAEAAsAAAABAA0AAAAFAAsAAAAAAA0AAAAGAAsAAAABAA0AAAAHAAsAAAAAAA0AAAAIAAsAAAABAA0AAAAJAAsAAAAAAA0AAAAKAAsAAAABAA0AAAALAAsAAAAAAA0AAAAMAAsAAAABAA0AAAANAAsAAAAAAA0AAAAOAAsAAAABAA0AAAAPAAsAAAAAAA0AAAAQAAsAAAABAA0AAAARAAsAAAAAAA0AAAASAAsAAAACAAsAAAATAAsAAAAFAAUAAAAUAAsAAAAFAAUAAAAVAAsAAAAFAAUAAAAWAAsAAAAFAAUAAAAXAAsAAAAFAAUAAAAYAAsAAAAFAAUAAAAZAAsAAAAAAAsAAAAAAAwAAAACAAoAAAABAAwAAAABAA0AAAACAAwAAAAAAA0AAAADAAwAAAABAA0AAAAEAAwAAAAAAA0AAAAFAAwAAAABAA0AAAAGAAwAAAAAAA0AAAAHAAwAAAABAA0AAAAIAAwAAAAAAA0AAAAJAAwAAAABAA0AAAAKAAwAAAAAAA0AAAALAAwAAAABAA0AAAAMAAwAAAAAAA0AAAANAAwAAAABAA0AAAAOAAwAAAAAAA0AAAAPAAwAAAABAA0AAAAQAAwAAAAAAA0AAAARAAwAAAABAA0AAAASAAwAAAACAAsAAAATAAwAAAAFAAUAAAAUAAwAAAAFAAUAAAAVAAwAAAAFAAUAAAAWAAwAAAAFAAUAAAAXAAwAAAAFAAUAAAAYAAwAAAAFAAUAAAAZAAwAAAAAAAsAAAAAAA0AAAACAAoAAAABAA0AAAAAAA0AAAACAA0AAAABAA0AAAADAA0AAAAAAA0AAAAEAA0AAAABAA0AAAAFAA0AAAAAAA0AAAAGAA0AAAABAA0AAAAHAA0AAAAAAA0AAAAIAA0AAAABAA0AAAAJAA0AAAAAAA0AAAAKAA0AAAABAA0AAAALAA0AAAAAAA0AAAAMAA0AAAABAA0AAAANAA0AAAAAAA0AAAAOAA0AAAABAA0AAAAPAA0AAAAAAA0AAAAQAA0AAAABAA0AAAARAA0AAAAAAA0AAAASAA0AAAACAAsAAAATAA0AAAAFAAUAAAAUAA0AAAAFAAUAAAAVAA0AAAAFAAUAAAAWAA0AAAAFAAUAAAAXAA0AAAAFAAUAAAAYAA0AAAAFAAUAAAAZAA0AAAAAAAsAAAAAAA4AAAACAAoAAAABAA4AAAABAA0AAAACAA4AAAAAAA0AAAADAA4AAAABAA0AAAAEAA4AAAAAAA0AAAAFAA4AAAABAA0AAAAGAA4AAAAAAA0AAAAHAA4AAAABAA0AAAAIAA4AAAAAAA0AAAAJAA4AAAABAA0AAAAKAA4AAAAAAA0AAAALAA4AAAABAA0AAAAMAA4AAAAAAA0AAAANAA4AAAABAA0AAAAOAA4AAAAAAA0AAAAPAA4AAAABAA0AAAAQAA4AAAAAAA0AAAARAA4AAAABAA0AAAASAA4AAAACAAsAAAATAA4AAAAFAAUAAAAUAA4AAAAFAAUAAAAVAA4AAAAFAAUAAAAWAA4AAAAFAAUAAAAXAA4AAAAFAAUAAAAYAA4AAAAFAAUAAAAZAA4AAAAAAAsAAAAAAA8AAAAAAAoAAAABAA8AAAABAAoAAAACAA8AAAABAAoAAAADAA8AAAABAAoAAAAEAA8AAAABAAoAAAAFAA8AAAABAAoAAAAGAA8AAAABAAoAAAAHAA8AAAADAAoAAAAIAA8AAAAAAAYAAAAJAA8AAAABAAYAAAAKAA8AAAABAAsAAAALAA8AAAABAAoAAAAMAA8AAAABAAoAAAANAA8AAAABAAoAAAAOAA8AAAABAAoAAAAPAA8AAAABAAoAAAAQAA8AAAABAAoAAAARAA8AAAABAAoAAAASAA8AAAAAAAoAAAATAA8AAAABAAoAAAAUAA8AAAABAAoAAAAVAA8AAAABAAoAAAAWAA8AAAABAAoAAAAXAA8AAAABAAoAAAAYAA8AAAABAAoAAAAZAA8AAAAAAAoAAAA=")
+tile_set = ExtResource("2_7spsw")
+
+[node name="Decals" type="TileMapLayer" parent="." unique_id=1284591795]
+tile_map_data = PackedByteArray("AAABAAMAAAAGAAcAAAACAAMAAAAGAAcAAAADAAMAAAAGAAcAAAAEAAMAAAAGAAcAAAAFAAMAAAAGAAcAAAAGAAMAAAAGAAcAAAAHAAMAAAAGAAcAAAAIAAMAAAAGAAcAAAAJAAMAAAAGAAcAAAAKAAMAAAAGAAcAAAALAAMAAAAGAAcAAAAMAAMAAAAGAAcAAAANAAMAAAAGAAcAAAAOAAMAAAAGAAcAAAAPAAMAAAAGAAcAAAAQAAMAAAAGAAcAAAARAAMAAAAGAAcAAAATAAMAAAAGAAcAAAAUAAMAAAAGAAcAAAAVAAMAAAAGAAcAAAAWAAMAAAAGAAcAAAAXAAMAAAAGAAcAAAAYAAMAAAAGAAcAAAAGAAQAAAAEAAcAAAAHAAQAAAAEAAcAAAARAAQAAAAFAAcAAAAYAAQAAAABAAgAAAADAAYAAAAFAAcAAAATAAYAAAABAAgAAAAEAAgAAAAEAAcAAAAJAAgAAAAFAAcAAAAOAAgAAAAEAAcAAAAXAAgAAAABAAgAAAAYAAgAAAAFAAcAAAADAAkAAAAHAAkAAAAIAAkAAAAHAAkAAAAKAAkAAAAHAAkAAAANAAkAAAAEAAcAAAAFAAoAAAAEAAcAAAAGAAoAAAAEAAcAAAAEAAsAAAAEAAcAAAALAAsAAAAHAAkAAAAFAA4AAAAEAAcAAAAGAA4AAAAFAAcAAAAIAA4AAAAHAAkAAAAPAA4AAAAFAAcAAAAXAA4AAAAEAAcAAAA=")
+tile_set = ExtResource("2_7spsw")
+collision_enabled = false
+
+[node name="FloorDecor" type="Node2D" parent="." unique_id=664070717]
+
+[node name="Entities" type="Node2D" parent="." unique_id=25466290]
+y_sort_enabled = true
+
+[node name="Obstacles" type="TileMapLayer" parent="Entities" unique_id=1066289102]
+y_sort_enabled = true
+tile_set = ExtResource("2_7spsw")
+
+[node name="FridgeTea" parent="Entities" unique_id=1733093541 instance=ExtResource("3_tiimk")]
+position = Vector2(32, 64)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+
+[node name="Sprite" parent="Entities/FridgeTea" index="0"]
+texture = ExtResource("5_24clk")
+centered = false
+offset = Vector2(-16, -56)
+hframes = 2
+
+[node name="Collision" parent="Entities/FridgeTea" index="1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Shelf" parent="Entities/FridgeTea" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "fridge_tea"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -62)
+
+[node name="Shape" parent="Entities/FridgeTea/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Furniture" parent="Entities/FridgeTea" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_fridge"
+
+[node name="BrokenFridge" parent="Entities" unique_id=1987514957 instance=ExtResource("3_tiimk")]
+position = Vector2(64, 64)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+variant = 1
+
+[node name="Sprite" parent="Entities/BrokenFridge" index="0"]
+texture = ExtResource("5_24clk")
+centered = false
+offset = Vector2(-16, -56)
+hframes = 2
+frame = 1
+
+[node name="Collision" parent="Entities/BrokenFridge" index="1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Shelf" parent="Entities/BrokenFridge" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "fridge_broken"
+messages = PackedStringArray("The big drink fridge is dark and silent.", "OUT OF ORDER. Getting it running again will be one of the first big jobs.")
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -62)
+
+[node name="Shape" parent="Entities/BrokenFridge/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Furniture" parent="Entities/BrokenFridge" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_fridge"
+
+[node name="FridgeSoda" parent="Entities" unique_id=80717185 instance=ExtResource("3_tiimk")]
+position = Vector2(96, 64)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+
+[node name="Sprite" parent="Entities/FridgeSoda" index="0"]
+texture = ExtResource("5_24clk")
+centered = false
+offset = Vector2(-16, -56)
+hframes = 2
+
+[node name="Collision" parent="Entities/FridgeSoda" index="1"]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Shelf" parent="Entities/FridgeSoda" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "fridge_soda"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -62)
+
+[node name="Shape" parent="Entities/FridgeSoda/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Furniture" parent="Entities/FridgeSoda" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_fridge"
+
+[node name="WallDecor1" type="StaticBody2D" parent="Entities" unique_id=130957112 instance=ExtResource("8_sg662")]
+position = Vector2(140, 46)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+variant = 2
+
+[node name="WallDecor2" type="StaticBody2D" parent="Entities" unique_id=1774676392 instance=ExtResource("8_sg662")]
+position = Vector2(172, 46)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+
+[node name="FreshChiller" parent="Entities" unique_id=1671930506 instance=ExtResource("9_vpuij")]
+position = Vector2(216, 64)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/FreshChiller" index="0"]
+texture = ExtResource("10_kjmbl")
+centered = false
+offset = Vector2(-26, -34)
+
+[node name="Collision" parent="Entities/FreshChiller" index="1"]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_r7w63")
+
+[node name="Shelf" parent="Entities/FreshChiller" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "chiller_fresh"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -40)
+
+[node name="Shape" parent="Entities/FreshChiller/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_obr8i")
+
+[node name="Furniture" parent="Entities/FreshChiller" index="3"]
+script = ExtResource("7_hp403")
+kind = "fresh_chiller"
+
+[node name="OpeningDayPhoto" type="StaticBody2D" parent="Entities" unique_id=1310373660 instance=ExtResource("11_3mi0d")]
+position = Vector2(270, 46)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+variant = 3
+
+[node name="SnackShelfA" parent="Entities" unique_id=166574407 instance=ExtResource("12_xo00j")]
+position = Vector2(72, 128)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+
+[node name="Sprite" parent="Entities/SnackShelfA" index="0"]
+texture = ExtResource("13_4qgx7")
+centered = false
+offset = Vector2(-24, -48)
+hframes = 3
+
+[node name="Collision" parent="Entities/SnackShelfA" index="1"]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_6nnd0")
+
+[node name="Shelf" parent="Entities/SnackShelfA" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "shelf_snacks_a"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -56)
+
+[node name="Shape" parent="Entities/SnackShelfA/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_6o0f0")
+
+[node name="Furniture" parent="Entities/SnackShelfA" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_shelf"
+
+[node name="SnackShelfB" parent="Entities" unique_id=881767384 instance=ExtResource("12_xo00j")]
+position = Vector2(120, 128)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+
+[node name="Sprite" parent="Entities/SnackShelfB" index="0"]
+texture = ExtResource("13_4qgx7")
+centered = false
+offset = Vector2(-24, -48)
+hframes = 3
+
+[node name="Collision" parent="Entities/SnackShelfB" index="1"]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_6nnd0")
+
+[node name="Shelf" parent="Entities/SnackShelfB" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "shelf_snacks_b"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -56)
+
+[node name="Shape" parent="Entities/SnackShelfB/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_6o0f0")
+
+[node name="Furniture" parent="Entities/SnackShelfB" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_shelf"
+
+[node name="InstantShelf" parent="Entities" unique_id=1446206641 instance=ExtResource("12_xo00j")]
+position = Vector2(72, 192)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+variant = 1
+
+[node name="Sprite" parent="Entities/InstantShelf" index="0"]
+texture = ExtResource("13_4qgx7")
+centered = false
+offset = Vector2(-24, -48)
+hframes = 3
+frame = 1
+
+[node name="Collision" parent="Entities/InstantShelf" index="1"]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_6nnd0")
+
+[node name="Shelf" parent="Entities/InstantShelf" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "shelf_instant"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -56)
+
+[node name="Shape" parent="Entities/InstantShelf/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_6o0f0")
+
+[node name="Furniture" parent="Entities/InstantShelf" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_shelf"
+
+[node name="HouseholdShelf" parent="Entities" unique_id=203543523 instance=ExtResource("12_xo00j")]
+position = Vector2(120, 192)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+variant = 2
+
+[node name="Sprite" parent="Entities/HouseholdShelf" index="0"]
+texture = ExtResource("13_4qgx7")
+centered = false
+offset = Vector2(-24, -48)
+hframes = 3
+frame = 2
+
+[node name="Collision" parent="Entities/HouseholdShelf" index="1"]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_6nnd0")
+
+[node name="Shelf" parent="Entities/HouseholdShelf" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "shelf_household"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -56)
+
+[node name="Shape" parent="Entities/HouseholdShelf/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_6o0f0")
+
+[node name="Furniture" parent="Entities/HouseholdShelf" index="3"]
+script = ExtResource("7_hp403")
+kind = "stock_shelf"
+
+[node name="MagazineRack" type="StaticBody2D" parent="Entities" unique_id=1789389635 instance=ExtResource("14_d6yqg")]
+position = Vector2(32, 232)
+collision_mask = 0
+
+[node name="DisplayRackA" parent="Entities" unique_id=59989758 instance=ExtResource("15_2ar2q")]
+position = Vector2(176, 160)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/DisplayRackA" index="0"]
+texture = ExtResource("16_yiyb8")
+centered = false
+offset = Vector2(-20, -40)
+
+[node name="Collision" parent="Entities/DisplayRackA" index="1"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_12pyr")
+
+[node name="Shelf" parent="Entities/DisplayRackA" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "display_rack_a"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -46)
+
+[node name="Shape" parent="Entities/DisplayRackA/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_b1rua")
+
+[node name="Furniture" parent="Entities/DisplayRackA" index="3"]
+script = ExtResource("7_hp403")
+kind = "display_rack"
+
+[node name="CandyDisplay" parent="Entities" unique_id=1574539346 instance=ExtResource("17_nhds8")]
+position = Vector2(176, 224)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/CandyDisplay" index="0"]
+texture = ExtResource("18_rko4m")
+centered = false
+offset = Vector2(-19, -30)
+
+[node name="Collision" parent="Entities/CandyDisplay" index="1"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_jgbyi")
+
+[node name="Shelf" parent="Entities/CandyDisplay" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("6_sgdpw")
+fixture_id = "candy_counter"
+prompt_text = "Manage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -36)
+
+[node name="Shape" parent="Entities/CandyDisplay/Shelf" index="0"]
+shape = SubResource("RectangleShape2D_ws8jx")
+
+[node name="Furniture" parent="Entities/CandyDisplay" index="3"]
+script = ExtResource("7_hp403")
+kind = "candy_display"
+
+[node name="CheckoutCounter" type="StaticBody2D" parent="Entities" unique_id=1130949533 instance=ExtResource("19_thn6m")]
+position = Vector2(232, 206)
+collision_mask = 0
+
+[node name="OrderTerminal" parent="Entities" unique_id=317565559 instance=ExtResource("20_swci7")]
+position = Vector2(270, 150)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/OrderTerminal" index="0"]
+texture = ExtResource("21_dda7p")
+centered = false
+offset = Vector2(-16, -38)
+
+[node name="Collision" parent="Entities/OrderTerminal" index="1"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_mw50a")
+
+[node name="Terminal" parent="Entities/OrderTerminal" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("22_qul7s")
+prompt_text = "Order"
+messages = PackedStringArray("The old order computer.")
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -44)
+
+[node name="Shape" parent="Entities/OrderTerminal/Terminal" index="0"]
+shape = SubResource("RectangleShape2D_opbi1")
+
+[node name="MopBucket1" type="StaticBody2D" parent="Entities" unique_id=840961359 instance=ExtResource("23_6d1ru")]
+position = Vector2(186, 112)
+collision_mask = 0
+
+[node name="DeliveryDoor" parent="Entities" unique_id=532222418 instance=ExtResource("24_aw6nx")]
+position = Vector2(352, 48)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/DeliveryDoor" index="0"]
+texture = ExtResource("25_3bttn")
+centered = false
+offset = Vector2(-14, -34)
+
+[node name="Door" parent="Entities/DeliveryDoor" index="1"]
+position = Vector2(0, 6)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("26_nnd5e")
+prompt_text = "Open"
+messages = PackedStringArray("The delivery door. Suppliers leave their boxes just inside.", "Orders are placed on the old computer behind the counter.")
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -40)
+
+[node name="Shape" parent="Entities/DeliveryDoor/Door" index="0"]
+shape = SubResource("RectangleShape2D_mtuni")
+
+[node name="DeliveryArea" type="Node2D" parent="Entities" unique_id=1106115302 instance=ExtResource("27_korfm")]
+y_sort_enabled = true
+position = Vector2(318, 84)
+script = ExtResource("28_d4jks")
+
+[node name="BoughtShelves" type="Node2D" parent="Entities" unique_id=1679760985 instance=ExtResource("29_geuco")]
+y_sort_enabled = true
+script = ExtResource("30_whh3v")
+
+[node name="WallDecor3" type="StaticBody2D" parent="Entities" unique_id=1415853660 instance=ExtResource("8_sg662")]
+position = Vector2(318, 46)
+collision_mask = 0
+script = ExtResource("4_aypc8")
+variant = 6
+
+[node name="StorageRackA" parent="Entities" unique_id=1916995818 instance=ExtResource("31_qyv40")]
+position = Vector2(328, 224)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/StorageRackA" index="0"]
+texture = ExtResource("32_ptk3f")
+centered = false
+offset = Vector2(-24, -50)
+
+[node name="Collision" parent="Entities/StorageRackA" index="1"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_15alu")
+
+[node name="Rack" parent="Entities/StorageRackA" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("33_uodob")
+fixture_id = "rack_a"
+prompt_text = "Storage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -64)
+
+[node name="Shape" parent="Entities/StorageRackA/Rack" index="0"]
+shape = SubResource("RectangleShape2D_ehkhh")
+
+[node name="Furniture" parent="Entities/StorageRackA" index="3"]
+script = ExtResource("7_hp403")
+kind = "storage_rack"
+
+[node name="StorageRackB" parent="Entities" unique_id=1249247998 instance=ExtResource("31_qyv40")]
+position = Vector2(376, 192)
+collision_mask = 0
+
+[node name="Sprite" parent="Entities/StorageRackB" index="0"]
+texture = ExtResource("32_ptk3f")
+centered = false
+offset = Vector2(-24, -50)
+
+[node name="Collision" parent="Entities/StorageRackB" index="1"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_15alu")
+
+[node name="Rack" parent="Entities/StorageRackB" index="2"]
+position = Vector2(0, 4)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("33_uodob")
+fixture_id = "rack_b"
+prompt_text = "Storage"
+messages = PackedStringArray()
+first_time_messages = PackedStringArray()
+prompt_offset = Vector2(0, -64)
+
+[node name="Shape" parent="Entities/StorageRackB/Rack" index="0"]
+shape = SubResource("RectangleShape2D_ehkhh")
+
+[node name="Furniture" parent="Entities/StorageRackB" index="3"]
+script = ExtResource("7_hp403")
+kind = "storage_rack"
+
+[node name="OpenSign" type="StaticBody2D" parent="Entities" unique_id=1594319039 instance=ExtResource("34_8f1ts")]
+position = Vector2(96, 238)
+collision_mask = 0
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=882019658]
+
+[node name="entrance" type="Marker2D" parent="SpawnPoints" unique_id=296562544]
+position = Vector2(144, 226)
+metadata/facing = "up"
+
+[node name="Exits" type="Node2D" parent="." unique_id=170405493]
+
+[node name="ToCentralTown" type="Area2D" parent="Exits" unique_id=276786888]
+position = Vector2(144, 253)
+script = ExtResource("35_23bw5")
+target_map = "central_town"
+target_spawn = "from_store"
+
+[node name="Shape" type="CollisionShape2D" parent="Exits/ToCentralTown" unique_id=867037900]
+shape = SubResource("RectangleShape2D_b7tvv")
+
+[editable path="Entities/FridgeTea"]
+[editable path="Entities/BrokenFridge"]
+[editable path="Entities/FridgeSoda"]
+[editable path="Entities/FreshChiller"]
+[editable path="Entities/SnackShelfA"]
+[editable path="Entities/SnackShelfB"]
+[editable path="Entities/InstantShelf"]
+[editable path="Entities/HouseholdShelf"]
+[editable path="Entities/DisplayRackA"]
+[editable path="Entities/CandyDisplay"]
+[editable path="Entities/OrderTerminal"]
+[editable path="Entities/DeliveryDoor"]
+[editable path="Entities/StorageRackA"]
+[editable path="Entities/StorageRackB"]

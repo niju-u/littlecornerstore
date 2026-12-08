@@ -1,0 +1,37 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/store/delivery_box.gd" id="1_box"]
+[ext_resource type="Texture2D" path="res://assets/store/delivery_box.png" id="2_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(16, 8)
+
+[node name="DeliveryBox" type="Area2D"]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_box")
+prompt_text = "Open"
+prompt_offset = Vector2(0, -26)
+
+[node name="Sprite" type="Sprite2D" parent="."]
+show_behind_parent = true
+texture = ExtResource("2_tex")
+centered = false
+offset = Vector2(-12, -21)
+hframes = 2
+
+[node name="Shape" type="CollisionShape2D" parent="."]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Body" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape2D" parent="Body"]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_body")

@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environments/props/trees.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/objects/prop_variant.gd" id="2_variant"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(10, 6)
+
+[node name="Tree" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+script = ExtResource("2_variant")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-24, -60)
+hframes = 7
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_body")

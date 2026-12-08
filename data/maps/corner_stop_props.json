@@ -1,0 +1,246 @@
+{
+	"_comment": "Built by tools/build_maps.gd. x/y = the prop's base (floor contact point) in pixels; exits x/y = top-left. Stock fixtures (Milestone 3) get their InventoryManager id via set, e.g. Shelf:fixture_id. Movable fixtures (section 4B) stand on the 16 px grid: x = footprint centre, y = footprint bottom edge; the player's moves are saved by StoreManager and override these defaults.",
+	"scenes": {
+		"drink_fridge": "res://scenes/objects/furniture/drink_fridge.tscn",
+		"wall_decor": "res://scenes/objects/furniture/wall_decor.tscn",
+		"wall_photo": "res://scenes/objects/furniture/wall_photo.tscn",
+		"magazine_rack": "res://scenes/objects/furniture/magazine_rack.tscn",
+		"checkout_counter": "res://scenes/objects/furniture/checkout_counter.tscn",
+		"mop_bucket": "res://scenes/objects/furniture/mop_bucket.tscn",
+		"cardboard_boxes": "res://scenes/objects/furniture/cardboard_boxes.tscn",
+		"back_door": "res://scenes/objects/furniture/back_door.tscn",
+		"stock_shelf": "res://scenes/store/stock_shelf.tscn",
+		"stock_fridge": "res://scenes/store/stock_fridge.tscn",
+		"fresh_chiller": "res://scenes/store/fresh_chiller.tscn",
+		"store_rack": "res://scenes/store/storage_rack.tscn",
+		"order_terminal": "res://scenes/store/order_terminal.tscn",
+		"delivery_area": "res://scenes/store/delivery_area.tscn",
+		"bought_shelves": "res://scenes/store/bought_shelves.tscn",
+		"candy_display": "res://scenes/store/candy_display.tscn",
+		"display_rack": "res://scenes/store/display_rack.tscn",
+		"open_sign": "res://scenes/store/open_sign.tscn"
+	},
+	"props": [
+		{
+			"name": "FridgeTea",
+			"scene": "stock_fridge",
+			"x": 32,
+			"y": 64,
+			"variant": 0,
+			"set": {
+				"Shelf:fixture_id": "fridge_tea"
+			}
+		},
+		{
+			"name": "BrokenFridge",
+			"scene": "stock_fridge",
+			"x": 64,
+			"y": 64,
+			"variant": 1,
+			"set": {
+				"Shelf:fixture_id": "fridge_broken",
+				"Shelf:prompt_text": "Check",
+				"Shelf:messages": [
+					"The big drink fridge is dark and silent.",
+					"OUT OF ORDER. Getting it running again will be one of the first big jobs."
+				]
+			}
+		},
+		{
+			"name": "FridgeSoda",
+			"scene": "stock_fridge",
+			"x": 96,
+			"y": 64,
+			"variant": 0,
+			"set": {
+				"Shelf:fixture_id": "fridge_soda"
+			}
+		},
+		{
+			"scene": "wall_decor",
+			"x": 140,
+			"y": 46,
+			"variant": 2
+		},
+		{
+			"scene": "wall_decor",
+			"x": 172,
+			"y": 46,
+			"variant": 0
+		},
+		{
+			"name": "FreshChiller",
+			"scene": "fresh_chiller",
+			"x": 216,
+			"y": 64,
+			"set": {
+				"Shelf:fixture_id": "chiller_fresh"
+			}
+		},
+		{
+			"name": "OpeningDayPhoto",
+			"scene": "wall_photo",
+			"x": 270,
+			"y": 46,
+			"variant": 3
+		},
+		{
+			"name": "SnackShelfA",
+			"scene": "stock_shelf",
+			"x": 72,
+			"y": 128,
+			"variant": 0,
+			"set": {
+				"Shelf:fixture_id": "shelf_snacks_a"
+			}
+		},
+		{
+			"name": "SnackShelfB",
+			"scene": "stock_shelf",
+			"x": 120,
+			"y": 128,
+			"variant": 0,
+			"set": {
+				"Shelf:fixture_id": "shelf_snacks_b"
+			}
+		},
+		{
+			"name": "InstantShelf",
+			"scene": "stock_shelf",
+			"x": 72,
+			"y": 192,
+			"variant": 1,
+			"set": {
+				"Shelf:fixture_id": "shelf_instant"
+			}
+		},
+		{
+			"name": "HouseholdShelf",
+			"scene": "stock_shelf",
+			"x": 120,
+			"y": 192,
+			"variant": 2,
+			"set": {
+				"Shelf:fixture_id": "shelf_household"
+			}
+		},
+		{
+			"name": "MagazineRack",
+			"scene": "magazine_rack",
+			"x": 32,
+			"y": 232
+		},
+		{
+			"name": "DisplayRackA",
+			"scene": "display_rack",
+			"x": 176,
+			"y": 160,
+			"set": {
+				"Shelf:fixture_id": "display_rack_a"
+			}
+		},
+		{
+			"name": "CandyDisplay",
+			"scene": "candy_display",
+			"x": 176,
+			"y": 224,
+			"set": {
+				"Shelf:fixture_id": "candy_counter"
+			}
+		},
+		{
+			"name": "CheckoutCounter",
+			"scene": "checkout_counter",
+			"x": 232,
+			"y": 206
+		},
+		{
+			"name": "OrderTerminal",
+			"scene": "order_terminal",
+			"x": 270,
+			"y": 150,
+			"set": {
+				"Terminal:messages": [
+					"The old order computer."
+				]
+			}
+		},
+		{
+			"scene": "mop_bucket",
+			"x": 186,
+			"y": 112
+		},
+		{
+			"name": "DeliveryDoor",
+			"scene": "back_door",
+			"x": 352,
+			"y": 48,
+			"set": {
+				"Door:messages": [
+					"The delivery door. Suppliers leave their boxes just inside.",
+					"Orders are placed on the old computer behind the counter."
+				]
+			}
+		},
+		{
+			"name": "DeliveryArea",
+			"scene": "delivery_area",
+			"x": 318,
+			"y": 84
+		},
+		{
+			"name": "BoughtShelves",
+			"scene": "bought_shelves",
+			"x": 0,
+			"y": 0
+		},
+		{
+			"scene": "wall_decor",
+			"x": 318,
+			"y": 46,
+			"variant": 6
+		},
+		{
+			"name": "StorageRackA",
+			"scene": "store_rack",
+			"x": 328,
+			"y": 224,
+			"set": {
+				"Rack:fixture_id": "rack_a"
+			}
+		},
+		{
+			"name": "StorageRackB",
+			"scene": "store_rack",
+			"x": 376,
+			"y": 192,
+			"set": {
+				"Rack:fixture_id": "rack_b"
+			}
+		},
+		{
+			"name": "OpenSign",
+			"scene": "open_sign",
+			"x": 96,
+			"y": 238
+		}
+	],
+	"spawns": {
+		"entrance": {
+			"x": 144,
+			"y": 226,
+			"facing": "up"
+		}
+	},
+	"exits": [
+		{
+			"name": "ToCentralTown",
+			"x": 128,
+			"y": 250,
+			"w": 32,
+			"h": 6,
+			"target_map": "central_town",
+			"target_spawn": "from_store"
+		}
+	]
+}

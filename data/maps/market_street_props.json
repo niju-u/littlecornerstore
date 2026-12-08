@@ -1,0 +1,526 @@
+{
+	"_comment": "Built by tools/build_maps.gd. x/y = the prop's base (floor contact point) in pixels; exits x/y = top-left. The other shop fronts stand closed until their interiors are built (WORLD_MAP.md Stage A).",
+	"scenes": {
+		"notice_board": "res://scenes/objects/props/notice_board.tscn",
+		"potted_plant": "res://scenes/objects/props/potted_plant.tscn",
+		"road_barrier": "res://scenes/objects/props/road_barrier.tscn",
+		"market_stall": "res://scenes/objects/props/market_stall.tscn",
+		"utility_pole": "res://scenes/objects/props/utility_pole.tscn",
+		"bicycle": "res://scenes/objects/props/bicycle.tscn",
+		"vending_machine": "res://scenes/objects/props/vending_machine.tscn",
+		"lumber_cart": "res://scenes/objects/props/lumber_cart.tscn",
+		"trash_bins": "res://scenes/objects/props/trash_bins.tscn",
+		"dahl_woodworks": "res://scenes/objects/buildings/dahl_woodworks.tscn",
+		"restaurant": "res://scenes/objects/buildings/restaurant.tscn",
+		"boutique": "res://scenes/objects/buildings/boutique.tscn",
+		"music_shop": "res://scenes/objects/buildings/music_shop.tscn",
+		"arcade": "res://scenes/objects/buildings/arcade.tscn",
+		"mechanic": "res://scenes/objects/buildings/mechanic.tscn",
+		"flower_shop": "res://scenes/objects/buildings/flower_shop.tscn",
+		"cafe": "res://scenes/objects/buildings/cafe.tscn",
+		"bookstore": "res://scenes/objects/buildings/bookstore.tscn",
+		"bakery": "res://scenes/objects/buildings/bakery.tscn",
+		"big_tree": "res://scenes/objects/town/big_tree.tscn",
+		"lamp_post": "res://scenes/objects/town/lamp_post.tscn",
+		"park_bench": "res://scenes/objects/town/park_bench.tscn",
+		"planter": "res://scenes/objects/town/planter.tscn",
+		"flower_bush": "res://scenes/objects/town/flower_bush.tscn"
+	},
+	"props": [
+		{
+			"name": "DahlWoodworks",
+			"scene": "dahl_woodworks",
+			"x": 117,
+			"y": 208,
+			"set": {
+				"Door:target_map": "dahl_woodworks",
+				"Door:target_spawn": "entrance"
+			}
+		},
+		{
+			"name": "CasaSofia",
+			"scene": "restaurant",
+			"x": 332,
+			"y": 208
+		},
+		{
+			"name": "RibbonAndLace",
+			"scene": "boutique",
+			"x": 482,
+			"y": 208
+		},
+		{
+			"name": "SantosMusic",
+			"scene": "music_shop",
+			"x": 694,
+			"y": 208
+		},
+		{
+			"name": "StarlightArcade",
+			"scene": "arcade",
+			"x": 852,
+			"y": 208
+		},
+		{
+			"name": "HanamoriAuto",
+			"scene": "mechanic",
+			"x": 966,
+			"y": 208
+		},
+		{
+			"name": "DeliveryGateSign",
+			"scene": "road_barrier",
+			"x": 32,
+			"y": 104,
+			"variant": 1,
+			"set": {
+				"Interactable:messages": [
+					"A padlocked yard gate. Timber is stacked behind it."
+				]
+			}
+		},
+		{
+			"name": "MarketBoard",
+			"scene": "notice_board",
+			"x": 592,
+			"y": 352,
+			"set": {
+				"Interactable:messages": [
+					"MARKET STREET NOTICES",
+					"'Weekend market: every Saturday and Sunday, rain or shine.'",
+					"'Dahl Woodworks - shelves, stools and repairs. Ask Henrik!'"
+				]
+			}
+		},
+		{
+			"name": "BenchWest",
+			"scene": "park_bench",
+			"x": 528,
+			"y": 430
+		},
+		{
+			"name": "BenchEast",
+			"scene": "park_bench",
+			"x": 656,
+			"y": 430
+		},
+		{
+			"name": "LumberCart",
+			"scene": "lumber_cart",
+			"x": 420,
+			"y": 420,
+			"set": {
+				"Interactable:messages": [
+					"Henrik's old hand cart. He doesn't need it at the square now he has the workshop.",
+					"The sign says \"Dahl Woodworks - shelves made to last\"."
+				]
+			}
+		},
+		{
+			"scene": "vending_machine",
+			"x": 452,
+			"y": 330
+		},
+		{
+			"scene": "trash_bins",
+			"x": 700,
+			"y": 340
+		},
+		{
+			"scene": "bicycle",
+			"x": 1080,
+			"y": 236
+		},
+		{
+			"scene": "potted_plant",
+			"x": 252,
+			"y": 216,
+			"variant": 0
+		},
+		{
+			"scene": "potted_plant",
+			"x": 410,
+			"y": 216,
+			"variant": 1
+		},
+		{
+			"scene": "potted_plant",
+			"x": 772,
+			"y": 216,
+			"variant": 0
+		},
+		{
+			"scene": "potted_plant",
+			"x": 930,
+			"y": 216,
+			"variant": 1
+		},
+		{
+			"scene": "lamp_post",
+			"x": 120,
+			"y": 318
+		},
+		{
+			"scene": "lamp_post",
+			"x": 360,
+			"y": 318
+		},
+		{
+			"scene": "lamp_post",
+			"x": 600,
+			"y": 318
+		},
+		{
+			"scene": "lamp_post",
+			"x": 730,
+			"y": 318
+		},
+		{
+			"scene": "lamp_post",
+			"x": 1100,
+			"y": 318
+		},
+		{
+			"scene": "utility_pole",
+			"x": 40,
+			"y": 316,
+			"variant": 0
+		},
+		{
+			"scene": "utility_pole",
+			"x": 200,
+			"y": 316,
+			"variant": 0
+		},
+		{
+			"scene": "utility_pole",
+			"x": 360,
+			"y": 316,
+			"variant": 0
+		},
+		{
+			"scene": "utility_pole",
+			"x": 520,
+			"y": 316,
+			"variant": 1
+		},
+		{
+			"scene": "utility_pole",
+			"x": 680,
+			"y": 316,
+			"variant": 0
+		},
+		{
+			"scene": "utility_pole",
+			"x": 840,
+			"y": 316,
+			"variant": 0
+		},
+		{
+			"scene": "utility_pole",
+			"x": 1000,
+			"y": 316,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 80,
+			"y": 30,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 150,
+			"y": 44,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 240,
+			"y": 28,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 300,
+			"y": 50,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 390,
+			"y": 30,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 470,
+			"y": 50,
+			"variant": 1
+		},
+		{
+			"scene": "big_tree",
+			"x": 540,
+			"y": 40,
+			"variant": 1
+		},
+		{
+			"scene": "big_tree",
+			"x": 650,
+			"y": 40,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 720,
+			"y": 30,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 800,
+			"y": 50,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 880,
+			"y": 28,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 950,
+			"y": 44,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 1060,
+			"y": 40,
+			"variant": 1
+		},
+		{
+			"scene": "big_tree",
+			"x": 1100,
+			"y": 120,
+			"variant": 1
+		},
+		{
+			"scene": "big_tree",
+			"x": 16,
+			"y": 400,
+			"variant": 0
+		},
+		{
+			"scene": "flower_bush",
+			"x": 560,
+			"y": 180
+		},
+		{
+			"scene": "flower_bush",
+			"x": 624,
+			"y": 190
+		},
+		{
+			"name": "RiversideBarrier",
+			"scene": "road_barrier",
+			"x": 592,
+			"y": 30,
+			"variant": 0,
+			"set": {
+				"Interactable:messages": [
+					"\"Steps to Riverside Park: closed while the bridge is mended.\""
+				]
+			}
+		},
+		{
+			"name": "PetalAndStem",
+			"scene": "flower_shop",
+			"x": 122,
+			"y": 480
+		},
+		{
+			"name": "LanternCafe",
+			"scene": "cafe",
+			"x": 286,
+			"y": 480
+		},
+		{
+			"name": "HanamoriBooks",
+			"scene": "bookstore",
+			"x": 850,
+			"y": 480
+		},
+		{
+			"name": "BrooksBakery",
+			"scene": "bakery",
+			"x": 1000,
+			"y": 480
+		},
+		{
+			"scene": "lamp_post",
+			"x": 202,
+			"y": 492
+		},
+		{
+			"scene": "lamp_post",
+			"x": 372,
+			"y": 492
+		},
+		{
+			"scene": "lamp_post",
+			"x": 744,
+			"y": 492
+		},
+		{
+			"scene": "lamp_post",
+			"x": 904,
+			"y": 492
+		},
+		{
+			"scene": "lamp_post",
+			"x": 1104,
+			"y": 492
+		},
+		{
+			"scene": "big_tree",
+			"x": 60,
+			"y": 570,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 300,
+			"y": 570,
+			"variant": 1
+		},
+		{
+			"scene": "big_tree",
+			"x": 500,
+			"y": 570,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 680,
+			"y": 570,
+			"variant": 0
+		},
+		{
+			"scene": "big_tree",
+			"x": 900,
+			"y": 570,
+			"variant": 1
+		},
+		{
+			"scene": "big_tree",
+			"x": 1060,
+			"y": 570,
+			"variant": 0
+		},
+		{
+			"scene": "planter",
+			"x": 470,
+			"y": 380
+		},
+		{
+			"scene": "planter",
+			"x": 714,
+			"y": 380
+		},
+		{
+			"scene": "planter",
+			"x": 470,
+			"y": 452
+		},
+		{
+			"scene": "planter",
+			"x": 714,
+			"y": 452
+		},
+		{
+			"scene": "flower_bush",
+			"x": 400,
+			"y": 500
+		},
+		{
+			"scene": "flower_bush",
+			"x": 780,
+			"y": 500
+		}
+	],
+	"spawns": {
+		"from_woodworks": {
+			"x": 117,
+			"y": 228,
+			"facing": "down"
+		},
+		"at_restaurant": {
+			"x": 332,
+			"y": 228,
+			"facing": "up"
+		},
+		"at_boutique": {
+			"x": 482,
+			"y": 228,
+			"facing": "up"
+		},
+		"at_music_shop": {
+			"x": 694,
+			"y": 228,
+			"facing": "up"
+		},
+		"at_arcade": {
+			"x": 852,
+			"y": 228,
+			"facing": "up"
+		},
+		"at_mechanic": {
+			"x": 966,
+			"y": 228,
+			"facing": "up"
+		},
+		"market": {
+			"x": 592,
+			"y": 400,
+			"facing": "down"
+		},
+		"from_central_town": {
+			"x": 1096,
+			"y": 264,
+			"facing": "left"
+		},
+		"at_flower_shop": {
+			"x": 122,
+			"y": 500,
+			"facing": "up"
+		},
+		"at_cafe": {
+			"x": 286,
+			"y": 500,
+			"facing": "up"
+		},
+		"at_bookstore": {
+			"x": 850,
+			"y": 500,
+			"facing": "up"
+		},
+		"at_bakery": {
+			"x": 1000,
+			"y": 500,
+			"facing": "up"
+		}
+	},
+	"exits": [
+		{
+			"name": "ToCentralTown",
+			"x": 1112,
+			"y": 208,
+			"w": 8,
+			"h": 112,
+			"target_map": "central_town",
+			"target_spawn": "from_market_street"
+		}
+	]
+}

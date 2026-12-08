@@ -1,0 +1,7 @@
+{
+	"_comment": "Henrik Dahl's stall in Town Square (CLAUDE.md section 4B). stock = furniture kinds from furniture.json that he sells; prices come from there.",
+	"name": "Dahl Woodworks",
+	"owner": "Henrik Dahl",
+	"greeting": "Shelves built by hand, made to last.",
+	"stock": ["tier_shelf_small", "tier_shelf_medium", "tier_shelf_large"]
+}

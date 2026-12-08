@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environments/furniture/checkout_counter.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/objects/interactable.gd" id="3_interactable"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(84, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(44, 24)
+
+[node name="CheckoutCounter" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-44, -46)
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Register" type="Area2D" parent="."]
+position = Vector2(0, 0)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("3_interactable")
+prompt_text = "Check"
+messages = PackedStringArray("The old register. It still works if you press the keys firmly.", "The counter will be busy once there's stock to sell.")
+first_time_messages = PackedStringArray("The register is hiding under a dust sheet.", "Taped to the drawer, a little card: \"Be kind to her, she sticks. - K.\"")
+seen_flag = "checked_old_register"
+prompt_offset = Vector2(0, -50)
+
+[node name="Shape" type="CollisionShape2D" parent="Register"]
+shape = SubResource("RectangleShape2D_i0")

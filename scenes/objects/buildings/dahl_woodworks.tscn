@@ -1,0 +1,53 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environments/market/dahl_woodworks.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/objects/map_door.gd" id="2_door"]
+[ext_resource type="Script" path="res://scripts/objects/interactable.gd" id="3_look"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(190, 84)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(40, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i1"]
+size = Vector2(28, 8)
+
+[node name="DahlWoodworks" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-77, -172)
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(34, -42)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Door" type="Area2D" parent="."]
+position = Vector2(0, -3)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_door")
+prompt_text = "Enter"
+messages = PackedStringArray()
+prompt_offset = Vector2(0, -70)
+
+[node name="Shape" type="CollisionShape2D" parent="Door"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Woodpile" type="Area2D" parent="."]
+position = Vector2(107, -3)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("3_look")
+prompt_text = "Look"
+messages = PackedStringArray("Planks stacked to dry under the lean-to. Each end is pencilled with a date.")
+prompt_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="Woodpile"]
+shape = SubResource("RectangleShape2D_i1")

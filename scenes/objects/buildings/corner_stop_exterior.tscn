@@ -1,0 +1,54 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environments/town/corner_stop.png" id="1_tex"]
+[ext_resource type="Script" path="res://scripts/objects/interactable.gd" id="3_interact"]
+[ext_resource type="Script" path="res://scripts/objects/map_door.gd" id="4_door"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(196, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i0"]
+size = Vector2(44, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i1"]
+size = Vector2(70, 8)
+
+[node name="CornerStopExterior" type="StaticBody2D"]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+offset = Vector2(-110, -206)
+
+[node name="Collision" type="CollisionShape2D" parent="."]
+position = Vector2(0, -75)
+shape = SubResource("RectangleShape2D_body")
+
+[node name="Door" type="Area2D" parent="."]
+position = Vector2(0, -3)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("4_door")
+prompt_text = "Enter"
+first_time_messages = PackedStringArray("Someone taped a note to the glass: \"CLOSED FOR RENOVATION. The new owner arrives soon!\"", "...The new owner. That's you.", "The automatic doors are switched off. You slide them open by hand.")
+seen_flag = "entered_corner_stop"
+prompt_offset = Vector2(0, -64)
+
+[node name="Shape" type="CollisionShape2D" parent="Door"]
+shape = SubResource("RectangleShape2D_i0")
+
+[node name="Window" type="Area2D" parent="."]
+position = Vector2(-60, -3)
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("3_interact")
+prompt_text = "Look"
+messages = PackedStringArray("Through the glass: long shelves, a register under a dust sheet, and one very faded onigiri poster.", "Every corner of this place is waiting for a second chance.")
+prompt_offset = Vector2(0, -64)
+
+[node name="Shape" type="CollisionShape2D" parent="Window"]
+shape = SubResource("RectangleShape2D_i1")

@@ -1,0 +1,899 @@
+{
+  "tile_size": 16,
+  "tiles": {
+    "concrete_crack": {
+      "coords": [
+        7,
+        5
+      ]
+    },
+    "concrete_line": {
+      "coords": [
+        6,
+        5
+      ]
+    },
+    "concrete_plain": {
+      "coords": [
+        5,
+        5
+      ]
+    },
+    "decal_crack_a": {
+      "coords": [
+        0,
+        8
+      ]
+    },
+    "decal_crack_b": {
+      "coords": [
+        1,
+        8
+      ]
+    },
+    "decal_drain": {
+      "coords": [
+        5,
+        9
+      ]
+    },
+    "decal_dust": {
+      "coords": [
+        4,
+        7
+      ]
+    },
+    "decal_leaves": {
+      "coords": [
+        6,
+        8
+      ]
+    },
+    "decal_litter": {
+      "coords": [
+        7,
+        9
+      ]
+    },
+    "decal_manhole": {
+      "coords": [
+        4,
+        9
+      ]
+    },
+    "decal_moss": {
+      "coords": [
+        1,
+        9
+      ]
+    },
+    "decal_mushrooms": {
+      "coords": [
+        2,
+        9
+      ]
+    },
+    "decal_oil": {
+      "coords": [
+        6,
+        9
+      ]
+    },
+    "decal_pebbles": {
+      "coords": [
+        7,
+        8
+      ]
+    },
+    "decal_petals_a": {
+      "coords": [
+        4,
+        8
+      ]
+    },
+    "decal_petals_b": {
+      "coords": [
+        5,
+        8
+      ]
+    },
+    "decal_puddle_big": {
+      "coords": [
+        3,
+        8
+      ]
+    },
+    "decal_puddle_small": {
+      "coords": [
+        2,
+        8
+      ]
+    },
+    "decal_scuff": {
+      "coords": [
+        5,
+        7
+      ]
+    },
+    "decal_tall_grass": {
+      "coords": [
+        3,
+        9
+      ]
+    },
+    "decal_wall_shadow": {
+      "coords": [
+        6,
+        7
+      ]
+    },
+    "decal_weeds": {
+      "coords": [
+        0,
+        9
+      ]
+    },
+    "fence_l": {
+      "collision": [
+        2,
+        8,
+        14,
+        6
+      ],
+      "coords": [
+        2,
+        6
+      ]
+    },
+    "fence_m": {
+      "collision": [
+        0,
+        8,
+        16,
+        6
+      ],
+      "coords": [
+        3,
+        6
+      ]
+    },
+    "fence_r": {
+      "collision": [
+        0,
+        8,
+        14,
+        6
+      ],
+      "coords": [
+        4,
+        6
+      ]
+    },
+    "fence_v": {
+      "collision": [
+        5,
+        0,
+        6,
+        16
+      ],
+      "coords": [
+        5,
+        6
+      ]
+    },
+    "flowerbed_a": {
+      "coords": [
+        4,
+        0
+      ]
+    },
+    "flowerbed_b": {
+      "coords": [
+        5,
+        0
+      ]
+    },
+    "genkan": {
+      "coords": [
+        4,
+        13
+      ]
+    },
+    "grass_0": {
+      "coords": [
+        0,
+        0
+      ]
+    },
+    "grass_1": {
+      "coords": [
+        1,
+        0
+      ]
+    },
+    "grass_2": {
+      "coords": [
+        2,
+        0
+      ]
+    },
+    "grass_3": {
+      "coords": [
+        3,
+        0
+      ]
+    },
+    "grass_4": {
+      "coords": [
+        2,
+        7
+      ]
+    },
+    "grass_5": {
+      "coords": [
+        3,
+        7
+      ]
+    },
+    "hedge_l": {
+      "collision": [
+        1,
+        6,
+        15,
+        10
+      ],
+      "coords": [
+        6,
+        6
+      ]
+    },
+    "hedge_m": {
+      "collision": [
+        0,
+        6,
+        16,
+        10
+      ],
+      "coords": [
+        7,
+        6
+      ]
+    },
+    "hedge_r": {
+      "collision": [
+        0,
+        6,
+        15,
+        10
+      ],
+      "coords": [
+        0,
+        7
+      ]
+    },
+    "hedge_single": {
+      "collision": [
+        1,
+        6,
+        14,
+        10
+      ],
+      "coords": [
+        1,
+        7
+      ]
+    },
+    "mat_l": {
+      "coords": [
+        0,
+        6
+      ]
+    },
+    "mat_r": {
+      "coords": [
+        1,
+        6
+      ]
+    },
+    "path_0": {
+      "coords": [
+        0,
+        1
+      ]
+    },
+    "path_1": {
+      "coords": [
+        1,
+        1
+      ]
+    },
+    "path_10": {
+      "coords": [
+        2,
+        2
+      ]
+    },
+    "path_11": {
+      "coords": [
+        3,
+        2
+      ]
+    },
+    "path_12": {
+      "coords": [
+        4,
+        2
+      ]
+    },
+    "path_13": {
+      "coords": [
+        5,
+        2
+      ]
+    },
+    "path_14": {
+      "coords": [
+        6,
+        2
+      ]
+    },
+    "path_15": {
+      "coords": [
+        7,
+        2
+      ]
+    },
+    "path_2": {
+      "coords": [
+        2,
+        1
+      ]
+    },
+    "path_3": {
+      "coords": [
+        3,
+        1
+      ]
+    },
+    "path_4": {
+      "coords": [
+        4,
+        1
+      ]
+    },
+    "path_5": {
+      "coords": [
+        5,
+        1
+      ]
+    },
+    "path_6": {
+      "coords": [
+        6,
+        1
+      ]
+    },
+    "path_7": {
+      "coords": [
+        7,
+        1
+      ]
+    },
+    "path_8": {
+      "coords": [
+        0,
+        2
+      ]
+    },
+    "path_9": {
+      "coords": [
+        1,
+        2
+      ]
+    },
+    "plaza_a": {
+      "coords": [
+        5,
+        13
+      ]
+    },
+    "plaza_b": {
+      "coords": [
+        6,
+        13
+      ]
+    },
+    "road_cross": {
+      "coords": [
+        3,
+        5
+      ]
+    },
+    "road_cross_shadow": {
+      "coords": [
+        4,
+        5
+      ]
+    },
+    "road_dash": {
+      "coords": [
+        1,
+        5
+      ]
+    },
+    "road_plain": {
+      "coords": [
+        0,
+        5
+      ]
+    },
+    "road_shadow": {
+      "coords": [
+        2,
+        5
+      ]
+    },
+    "sidewalk_0": {
+      "coords": [
+        0,
+        3
+      ]
+    },
+    "sidewalk_1": {
+      "coords": [
+        1,
+        3
+      ]
+    },
+    "sidewalk_10": {
+      "coords": [
+        2,
+        4
+      ]
+    },
+    "sidewalk_11": {
+      "coords": [
+        3,
+        4
+      ]
+    },
+    "sidewalk_12": {
+      "coords": [
+        4,
+        4
+      ]
+    },
+    "sidewalk_13": {
+      "coords": [
+        5,
+        4
+      ]
+    },
+    "sidewalk_14": {
+      "coords": [
+        6,
+        4
+      ]
+    },
+    "sidewalk_15": {
+      "coords": [
+        7,
+        4
+      ]
+    },
+    "sidewalk_2": {
+      "coords": [
+        2,
+        3
+      ]
+    },
+    "sidewalk_3": {
+      "coords": [
+        3,
+        3
+      ]
+    },
+    "sidewalk_4": {
+      "coords": [
+        4,
+        3
+      ]
+    },
+    "sidewalk_5": {
+      "coords": [
+        5,
+        3
+      ]
+    },
+    "sidewalk_6": {
+      "coords": [
+        6,
+        3
+      ]
+    },
+    "sidewalk_7": {
+      "coords": [
+        7,
+        3
+      ]
+    },
+    "sidewalk_8": {
+      "coords": [
+        0,
+        4
+      ]
+    },
+    "sidewalk_9": {
+      "coords": [
+        1,
+        4
+      ]
+    },
+    "stepping_stone": {
+      "coords": [
+        6,
+        0
+      ]
+    },
+    "steps_low": {
+      "coords": [
+        3,
+        15
+      ]
+    },
+    "steps_top": {
+      "coords": [
+        2,
+        15
+      ]
+    },
+    "storefloor_a": {
+      "coords": [
+        0,
+        13
+      ]
+    },
+    "storefloor_b": {
+      "coords": [
+        1,
+        13
+      ]
+    },
+    "tatami_l": {
+      "coords": [
+        2,
+        13
+      ]
+    },
+    "tatami_r": {
+      "coords": [
+        3,
+        13
+      ]
+    },
+    "terrace_low": {
+      "collision": [
+        0,
+        0,
+        16,
+        14
+      ],
+      "coords": [
+        1,
+        15
+      ]
+    },
+    "terrace_top": {
+      "collision": [
+        0,
+        4,
+        16,
+        12
+      ],
+      "coords": [
+        0,
+        15
+      ]
+    },
+    "wall_block_lower": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        5,
+        12
+      ]
+    },
+    "wall_block_upper": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        4,
+        12
+      ]
+    },
+    "wall_plank_lower": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        1,
+        14
+      ]
+    },
+    "wall_plank_upper": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        0,
+        14
+      ]
+    },
+    "wall_plaster_lower": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        1,
+        12
+      ]
+    },
+    "wall_plaster_upper": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        0,
+        12
+      ]
+    },
+    "wall_store_lower": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        3,
+        12
+      ]
+    },
+    "wall_store_upper": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        2,
+        12
+      ]
+    },
+    "wallcap_0": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        0,
+        10
+      ]
+    },
+    "wallcap_1": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        1,
+        10
+      ]
+    },
+    "wallcap_10": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        2,
+        11
+      ]
+    },
+    "wallcap_11": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        3,
+        11
+      ]
+    },
+    "wallcap_12": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        4,
+        11
+      ]
+    },
+    "wallcap_13": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        5,
+        11
+      ]
+    },
+    "wallcap_14": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        6,
+        11
+      ]
+    },
+    "wallcap_15": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        7,
+        11
+      ]
+    },
+    "wallcap_2": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        2,
+        10
+      ]
+    },
+    "wallcap_3": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        3,
+        10
+      ]
+    },
+    "wallcap_4": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        4,
+        10
+      ]
+    },
+    "wallcap_5": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        5,
+        10
+      ]
+    },
+    "wallcap_6": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        6,
+        10
+      ]
+    },
+    "wallcap_7": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        7,
+        10
+      ]
+    },
+    "wallcap_8": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        0,
+        11
+      ]
+    },
+    "wallcap_9": {
+      "collision": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "coords": [
+        1,
+        11
+      ]
+    },
+    "wood_a": {
+      "coords": [
+        6,
+        12
+      ]
+    },
+    "wood_b": {
+      "coords": [
+        7,
+        12
+      ]
+    }
+  }
+}

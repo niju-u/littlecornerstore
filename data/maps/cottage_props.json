@@ -1,0 +1,146 @@
+{
+	"_comment": "Built by tools/build_maps.gd. x/y = the prop's base (floor contact point) in pixels; exits x/y = top-left.",
+	"scenes": {
+		"kitchen_counter": "res://scenes/objects/furniture/kitchen_counter.tscn",
+		"small_fridge": "res://scenes/objects/furniture/small_fridge.tscn",
+		"wall_decor": "res://scenes/objects/furniture/wall_decor.tscn",
+		"crt_tv": "res://scenes/objects/furniture/crt_tv.tscn",
+		"bookshelf": "res://scenes/objects/furniture/bookshelf.tscn",
+		"wardrobe": "res://scenes/objects/furniture/wardrobe.tscn",
+		"bed": "res://scenes/objects/furniture/bed.tscn",
+		"rug": "res://scenes/objects/furniture/rug.tscn",
+		"low_table": "res://scenes/objects/furniture/low_table.tscn",
+		"cardboard_boxes": "res://scenes/objects/furniture/cardboard_boxes.tscn",
+		"shoe_rack": "res://scenes/objects/furniture/shoe_rack.tscn",
+		"potted_plant": "res://scenes/objects/props/potted_plant.tscn"
+	},
+	"props": [
+		{
+			"name": "KitchenCounter",
+			"scene": "kitchen_counter",
+			"x": 52,
+			"y": 62
+		},
+		{
+			"name": "SmallFridge",
+			"scene": "small_fridge",
+			"x": 100,
+			"y": 58
+		},
+		{
+			"scene": "wall_decor",
+			"x": 128,
+			"y": 46,
+			"variant": 4
+		},
+		{
+			"name": "Tv",
+			"scene": "crt_tv",
+			"x": 160,
+			"y": 64
+		},
+		{
+			"name": "Bookshelf",
+			"scene": "bookshelf",
+			"x": 200,
+			"y": 58
+		},
+		{
+			"name": "Wardrobe",
+			"scene": "wardrobe",
+			"x": 240,
+			"y": 58
+		},
+		{
+			"scene": "wall_decor",
+			"x": 288,
+			"y": 46,
+			"variant": 5
+		},
+		{
+			"name": "Bed",
+			"scene": "bed",
+			"x": 312,
+			"y": 104
+		},
+		{
+			"scene": "rug",
+			"x": 160,
+			"y": 128,
+			"variant": 0,
+			"layer": "floor"
+		},
+		{
+			"scene": "rug",
+			"x": 300,
+			"y": 128,
+			"variant": 1,
+			"layer": "floor"
+		},
+		{
+			"name": "LowTable",
+			"scene": "low_table",
+			"x": 160,
+			"y": 134
+		},
+		{
+			"name": "MovingBoxes",
+			"scene": "cardboard_boxes",
+			"x": 36,
+			"y": 168,
+			"variant": 0,
+			"set": {
+				"Interactable:messages": [
+					"Your moving boxes. Unpacking can wait."
+				]
+			}
+		},
+		{
+			"scene": "cardboard_boxes",
+			"x": 70,
+			"y": 188,
+			"variant": 1,
+			"set": {
+				"Interactable:messages": [
+					"A box labelled KITCHEN. It's mostly mugs."
+				]
+			}
+		},
+		{
+			"name": "ShoeRack",
+			"scene": "shoe_rack",
+			"x": 220,
+			"y": 200
+		},
+		{
+			"scene": "potted_plant",
+			"x": 134,
+			"y": 200,
+			"variant": 1
+		},
+		{
+			"scene": "potted_plant",
+			"x": 330,
+			"y": 190,
+			"variant": 0
+		}
+	],
+	"spawns": {
+		"entrance": {
+			"x": 176,
+			"y": 196,
+			"facing": "up"
+		}
+	},
+	"exits": [
+		{
+			"name": "ToCentralTown",
+			"x": 160,
+			"y": 218,
+			"w": 32,
+			"h": 6,
+			"target_map": "central_town",
+			"target_spawn": "from_cottage"
+		}
+	]
+}

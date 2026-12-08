@@ -1,0 +1,33 @@
+{
+	"_comment": "Movable store furniture (CLAUDE.md section 4B). size = footprint in 16 px tiles when facing front; turned fixtures swap width and depth. facings lists the ways a kind can face: front-only kinds have no side art. side = the side-facing sprite (faces right; facing left mirrors it) and where its interaction zone sits, in pixels from the fixture's base (the bottom-centre of its footprint). The fixture's contents, categories and name live in InventoryManager under its fixture id and never change when it moves. category_options = the product categories the player can pick for a shelf of this kind when they put it down (\"\" = mixed, the shelf type's own rules); kinds with fewer than two options never ask. sign_frames = which sprite frame (printed shelf sign) shows for a chosen category; a chosen category without a printed sign gets a drawn one over the printed sign at sign_rects (frame pixels, per facing; side mirrors for left), and kinds without printed signs get one above the shelf (user request, 2026-12-07). Kinds with \"shelf\" can be bought (price, business funds) from the furniture maker: they arrive as a flat-pack box and become a new shelf of that type with slots x slot_capacity spaces when placed.",
+	"grid": 16,
+	"kinds": {
+		"stock_shelf": {
+			"name": "Gondola shelf", "size": [3, 1], "facings": ["front", "right", "left"],
+			"category_options": ["snacks", "bakery", "instant_food", "household", "personal_care", "stationery", "seasonal"],
+			"sign_frames": {"snacks": 0, "instant_food": 1, "household": 2},
+			"sign_rects": {"front": [6, 0, 36, 9], "side": [4, 53, 14, 9]},
+			"side": {"texture": "res://assets/store/stock_shelf_side.png", "hframes": 3, "offset": [-11, -82],
+				"interact_pos": [12, -24], "interact_size": [10, 44], "prompt_offset": [-12, -62]}
+		},
+		"display_rack": {
+			"name": "Display rack", "size": [2, 1], "facings": ["front", "right", "left"],
+			"category_options": ["snacks", "stationery"],
+			"side": {"texture": "res://assets/store/display_rack_side.png", "hframes": 1, "offset": [-10, -62],
+				"interact_pos": [12, -16], "interact_size": [10, 28], "prompt_offset": [-12, -50]}
+		},
+		"stock_fridge": {"name": "Drink fridge", "size": [2, 1], "facings": ["front"], "category_options": ["drinks", "fresh_food"]},
+		"fresh_chiller": {"name": "Fresh food chiller", "size": [3, 1], "facings": ["front"]},
+		"candy_display": {"name": "Candy display", "size": [2, 1], "facings": ["front"]},
+		"storage_rack": {"name": "Storage rack", "size": [3, 1], "facings": ["front"]},
+		"tier_shelf_small": {"name": "Small shelf", "size": [2, 1], "facings": ["front"], "category_options": ["snacks", "drinks", "bakery", "instant_food", "household", "personal_care", "stationery", "seasonal"],
+			"scene": "res://scenes/store/tier_shelf_small.tscn", "icon": "res://assets/store/tier_shelf_small.png",
+			"shelf": {"type": "general_shelf", "slots": 1, "slot_capacity": 8}, "price": 600},
+		"tier_shelf_medium": {"name": "Medium shelf", "size": [2, 1], "facings": ["front"], "category_options": ["snacks", "drinks", "bakery", "instant_food", "household", "personal_care", "stationery", "seasonal"],
+			"scene": "res://scenes/store/tier_shelf_medium.tscn", "icon": "res://assets/store/tier_shelf_medium.png",
+			"shelf": {"type": "general_shelf", "slots": 2, "slot_capacity": 8}, "price": 1100},
+		"tier_shelf_large": {"name": "Large shelf", "size": [2, 1], "facings": ["front"], "category_options": ["snacks", "drinks", "bakery", "instant_food", "household", "personal_care", "stationery", "seasonal"],
+			"scene": "res://scenes/store/tier_shelf_large.tscn", "icon": "res://assets/store/tier_shelf_large.png",
+			"shelf": {"type": "general_shelf", "slots": 3, "slot_capacity": 8}, "price": 1500}
+	}
+}

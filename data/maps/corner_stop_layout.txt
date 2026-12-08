@@ -1,0 +1,23 @@
+# Little Corner Store - Corner Stop interior (26 x 16 tiles, 16 px each)
+# Rebuild after editing:  godot --headless --path . --script res://tools/build_maps.gd
+# Legend (interiors):
+#   #  wall top (cap)             w  plaster wall face   n  store wall face   v  block wall face
+#   ,  wood floor                 _  store floor         t  tatami           g  genkan stone
+#   q  indoor concrete            m  entrance mat
+# Lines starting with "# " are comments. Rows may start with '#' walls.
+##########################
+#nnnnnnnnnnnnnnnnn#vvvvvv#
+#nnnnnnnnnnnnnnnnn#vvvvvv#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#__________________qqqqqq#
+#__________________qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+#_________________#qqqqqq#
+########mm################
